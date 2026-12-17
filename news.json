@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T14:40:13.720930+00:00",
+ "updated": "2026-12-17T19:25:06.476206+00:00",
  "items": [
   {
    "feedId": "community-own",
@@ -308,6 +308,21 @@
    "feedId": "nb-naklang",
    "category": "นากลาง",
    "source": "Google News",
+   "publisher": "ข่าวสด",
+   "title": "บุกจับ ชายวัย 41 ปี อ้างชื่นชอบอาวุธ ซื้อสะสม ปืนสงคราม ระเบิด กระสุน อื้อ",
+   "link": "https://www.khaosod.co.th/around-thailand/news_10485832",
+   "summary": "ที่มา: ข่าวสด",
+   "content": "",
+   "imageUrl": "https://www.khaosod.co.th/wpapp/uploads/2026/11/GUN-6.jpg",
+   "published": "2026-11-27T08:00:00+00:00",
+   "glink": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1LTUN5QXYyamdSTDJtQzBBUGM2VVg5ZEJDWldGOW02Y0o4b2syc2cxeVhyTGdfejdFX2xXVzJ1MXFXRjVTU19sT01ldWJpa3dId0F0S0N0QmhJZjMxbG1PRDRKVHRxdw?oc=5",
+   "hint": "บุกจับ ชายวัย 41 ปี อ้างชื่นชอบอาวุธ ซื้อสะสม ปืนสงคราม ระเบิด กระสุน อื้อ ตำรวจไซเบอร์ บุกจับ ชายวัย 41 ปี ชาวหนองบัวลำภู อ้างชื่นชอบอาวุธ ซื้อสะสม ปืนสงคราม ระเบิด กระสุน เป็นจำนวนมาก ถูกส่งดำเนินคดี บุกจับ ชายวัย 41 ปี อ้างชื่นชอบอาวุธ ซื้อสะสม ปืนสงคราม ระเบิด กระสุน อื้อ",
+   "nb": true
+  },
+  {
+   "feedId": "nb-naklang",
+   "category": "นากลาง",
+   "source": "Google News",
    "publisher": "ช่อง 7",
    "title": "รวบ ชาย 41 ปี ซุกคลังแสงปืนสงครามเต็มบ้าน จ.หนองบัวลำภู",
    "link": "https://www.ch7.com/en/news/206396/",
@@ -317,21 +332,6 @@
    "published": "2026-11-27T08:00:00+00:00",
    "glink": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE40WUNBZ293SkZiVzFfRUhpN0dOaE1vdFJYMi1wNmR1NExNYkMxVTk1V2daRTlULUgzN3FOaDBfSkprTjNldXhNZFJLaw?oc=5",
    "hint": "",
-   "nb": true
-  },
-  {
-   "feedId": "nb-naklang",
-   "category": "นากลาง",
-   "source": "Google News",
-   "publisher": "LINE TODAY",
-   "title": "บุกจับ ชายวัย 41 ปี อ้างชื่นชอบอาวุธ ซื้อสะสม ปืนสงคราม ระเบิด กระสุน อื้อ | Khaosod",
-   "link": "https://today.line.me/th/v3/article/WBOBz6E",
-   "summary": "ที่มา: LINE TODAY",
-   "content": "",
-   "imageUrl": "https://today-obs.line-scdn.net/0hl0Xv2Ki1Mx9lDy5wkuRMSF1ZP25WaSkWR2goLhUPa3pAIyAcWDxgfENYajMbPnYcRWwvLEkLZSdAaiYdWQ/w1200",
-   "published": "2026-11-27T08:00:00+00:00",
-   "glink": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBMQUdzRzFzcDEwcU9HdkhmYkZLSFFGaHJJYnVoSkFEUkFGdEQ1REE1SktKYXJ6YmdmZm9HTzgxU2pWb3B1OVJVMXo1WUNRYnExRERoNEtB?oc=5",
-   "hint": "บุกจับ ชายวัย 41 ปี อ้างชื่นชอบอาวุธ ซื้อสะสม ปืนสงคราม ระเบิด กระสุน อื้อ | Khaosod | LINE TODAY ตำรวจไซเบอร์ บุกจับ ชายวัย 41 ปี ชาวหนองบัวลำภู อ้างชื่นชอบอาวุธ ไม่เคยนำไปทำร้ายใคร ซื้อสะสม ปืนสงคราม ระเบิด กระสุน เป็นจำนวนมาก ถูกส่งดำเนิ... บุกจับ ชายวัย 41 ปี อ้างชื่นชอบอาวุธ ซื้อสะสม ปืนสงคราม ระเบิด กระสุน อื้อ | Khaosod | LINE TODAY",
    "nb": true
   },
   {
@@ -398,21 +398,6 @@
    "feedId": "nb-sribunruang",
    "category": "ศรีบุญเรือง",
    "source": "Google News",
-   "publisher": "เดลินิวส์",
-   "title": "หนองบัวลำภู แถลงข่าว Kick Off โครงการ “ชวนคนไทยดูหนังไทย”",
-   "link": "https://www.dailynews.co.th/news/6433882/",
-   "summary": "ที่มา: เดลินิวส์",
-   "content": "",
-   "imageUrl": "",
-   "published": "2026-12-12T10:43:42+00:00",
-   "glink": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5GTE9mR21LdnU2VEs1VDJkTEFzX3ViOFdjaHRZSFBmOEpxUzdKaGhuLTJ4M0xVSzZTWmIxYTBlYWRhYmZWZlBtVEFEMFM0U3M2SWNF?oc=5",
-   "hint": "Just a moment...",
-   "nb": true
-  },
-  {
-   "feedId": "nb-sribunruang",
-   "category": "ศรีบุญเรือง",
-   "source": "Google News",
    "publisher": "DMC.tv",
    "title": "วัดธาตุศรีคุณ จัดพิธีถวายพระบรมสารีริกธาตุ องค์พระประธานธรรม รัตนชาติ ประดิษฐาน ณ เจดีย์พระธาตุศรีคุณ : ข่าวประชาสัมพันธ์",
    "link": "https://www.dmc.tv/article/35871",
@@ -423,6 +408,21 @@
    "glink": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1fVFNJaVdOeW1xTDY3OFVMMnYyMXR0YVE2Q2kxcXZUWS15LWcxT2FrWmJtRzUzVEdrM3plT3kxejctRWozYVNB?oc=5",
    "hint": "วัดธาตุศรีคุณ จัดพิธีถวายพระบรมสารีริกธาตุ องค์พระประธานธรรม รัตนชาติ ประดิษฐาน ณ เจดีย์พระธาตุศรีคุณ : ข่าวกฐินสามัคคีทั่วไทย พิธีถวายพระบรมสารีริกธาตุ องค์พระประธานธรรม รัตนชาติ เพื่อประดิษฐานบนเจดีย์พระธาตุศรีคุณ ณ วัดธาตุศรีคุณ จังหวัดนครพนม ปูชนียสถานคู่บ้านคู่เมืองของชาวบ้านวัดธาตุศรีคุณ อำเภอนาแก จังหวัดนครพนม นำความปลาบปลื้มปีติใจมาสู่พุทธศาสนิกชนเป็นอย่างมาก วัดธาตุศรีคุณ จัดพิธีถวายพระบร",
    "nb": false
+  },
+  {
+   "feedId": "nb-sribunruang",
+   "category": "ศรีบุญเรือง",
+   "source": "Google News",
+   "publisher": "เดลินิวส์",
+   "title": "หนองบัวลำภู แถลงข่าว Kick Off โครงการ “ชวนคนไทยดูหนังไทย”",
+   "link": "https://www.dailynews.co.th/news/6433882/",
+   "summary": "ที่มา: เดลินิวส์",
+   "content": "",
+   "imageUrl": "",
+   "published": "2026-12-12T10:43:42+00:00",
+   "glink": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5GTE9mR21LdnU2VEs1VDJkTEFzX3ViOFdjaHRZSFBmOEpxUzdKaGhuLTJ4M0xVSzZTWmIxYTBlYWRhYmZWZlBtVEFEMFM0U3M2SWNF?oc=5",
+   "hint": "Just a moment...",
+   "nb": true
   },
   {
    "feedId": "nb-sribunruang",
@@ -578,21 +578,6 @@
    "feedId": "nb-travel",
    "category": "ท่องเที่ยว",
    "source": "Google News",
-   "publisher": "posttoday",
-   "title": "หนองบัวลำภูจัดใหญ่ \"ภูพานน้อย มิวสิคเฟสติวัล ครั้งที่ 2\"",
-   "link": "https://www.posttoday.com/pr-news/pr-news/752635",
-   "summary": "ที่มา: posttoday",
-   "content": "",
-   "imageUrl": "https://image.posttoday.com/uploads/images/md/2026/11/0RxO54WXShRK6QSeVrCg.webp",
-   "published": "2026-11-27T08:00:00+00:00",
-   "glink": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBBdzkzd2pwR1Y3Q3JSSWRzY0tDZHdlRXlVeklwbGRGVXl0ZHBFcnFtQW5HUkpDX3hNVnVxUUdZU2REdFRJRkJUSzMwZm9qYTRvMnhSUVBVMDZWdmZI?oc=5",
-   "hint": "หนองบัวลำภูจัดใหญ่ \"ภูพานน้อย มิวสิคเฟสติวัล ครั้งที่ 2\" นายก อบจ.หนองบัวลำภู ชวนขึ้นภู! จัดใหญ่ \"ภูพานน้อย มิวสิคเฟสติวัล ครั้งที่ 2\" (PPN Music Festival 2569) ชมฟรีคอนเสิร์ตบนภูเขาแห่งเดียวในประเทศไทย 12 คืน 12 ศิลปิน 4-27 ธันวาคมนี้ หนองบัวลำภูจัดใหญ่ \"ภูพานน้อย มิวสิคเฟสติวัล ครั้งที่ 2\"",
-   "nb": true
-  },
-  {
-   "feedId": "nb-travel",
-   "category": "ท่องเที่ยว",
-   "source": "Google News",
    "publisher": "ผู้จัดการออนไลน์",
    "title": "คนไทยเที่ยว \"กระบี่\" แพงสุด เปิดสถิติค่าใช้จ่ายเฉลี่ยของชาวไทยเมื่อไปเที่ยวแต่ละจังหวัด",
    "link": "https://mgronline.com/travel/detail/9690000111253",
@@ -603,6 +588,21 @@
    "glink": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBpODh2bV81UG5Nc2lYekhkRUJCTjhpSzVYUGRXenBSY2FMc3A1Y2h0c2VmUXZETWdCa2twSVlSbkZ1SG5OaThSN3l3OWxhSTN1ZEdlT3hCMDd0UTc4YlE?oc=5",
    "hint": "à¸à¸à¹à¸à¸¢à¹à¸à¸µà¹à¸¢à¸§ \"à¸à¸£à¸°à¸à¸µà¹\" à¹à¸à¸à¸ªà¸¸à¸ à¹à¸à¸´à¸à¸ªà¸à¸´à¸à¸´à¸à¹à¸²à¹à¸à¹à¸à¹à¸²à¸¢à¹à¸à¸¥à¸µà¹à¸¢à¸à¸­à¸à¸à¸²à¸§à¹à¸à¸¢à¹à¸¡à¸·à¹à¸­à¹à¸à¹à¸à¸µà¹à¸¢à¸§à¹à¸à¹à¸¥à¸°à¸à¸±à¸à¸«à¸§à¸±à¸ à¸à¹à¸­à¸¡à¸¹à¸¥à¸ªà¸à¸´à¸à¸´ 10 à¸­à¸±à¸à¸à¸±à¸à¹à¸£à¸à¸à¸µà¹à¸à¸±à¸à¸à¹à¸­à¸à¹à¸à¸µà¹à¸¢à¸§à¸à¸²à¸§à¹à¸à¸¢à¸¡à¸µà¸à¹à¸²à¹",
    "nb": false
+  },
+  {
+   "feedId": "nb-travel",
+   "category": "ท่องเที่ยว",
+   "source": "Google News",
+   "publisher": "posttoday",
+   "title": "หนองบัวลำภูจัดใหญ่ \"ภูพานน้อย มิวสิคเฟสติวัล ครั้งที่ 2\"",
+   "link": "https://www.posttoday.com/pr-news/pr-news/752635",
+   "summary": "ที่มา: posttoday",
+   "content": "",
+   "imageUrl": "https://image.posttoday.com/uploads/images/md/2026/11/0RxO54WXShRK6QSeVrCg.webp",
+   "published": "2026-11-27T08:00:00+00:00",
+   "glink": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBBdzkzd2pwR1Y3Q3JSSWRzY0tDZHdlRXlVeklwbGRGVXl0ZHBFcnFtQW5HUkpDX3hNVnVxUUdZU2REdFRJRkJUSzMwZm9qYTRvMnhSUVBVMDZWdmZI?oc=5",
+   "hint": "หนองบัวลำภูจัดใหญ่ \"ภูพานน้อย มิวสิคเฟสติวัล ครั้งที่ 2\" นายก อบจ.หนองบัวลำภู ชวนขึ้นภู! จัดใหญ่ \"ภูพานน้อย มิวสิคเฟสติวัล ครั้งที่ 2\" (PPN Music Festival 2569) ชมฟรีคอนเสิร์ตบนภูเขาแห่งเดียวในประเทศไทย 12 คืน 12 ศิลปิน 4-27 ธันวาคมนี้ หนองบัวลำภูจัดใหญ่ \"ภูพานน้อย มิวสิคเฟสติวัล ครั้งที่ 2\"",
+   "nb": true
   },
   {
    "feedId": "nb-travel",
@@ -632,21 +632,6 @@
    "published": "2026-11-27T08:00:00+00:00",
    "glink": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NWXcwemluTjZHTXBrZl9saVFRemd3eUhVLUVDWFVYV2pfSTJ3d0w5RmNFSEFrTlBPSTZMX0JPbldJRkd3TkdxSDVtdGROZHQxS1dSNFBPR1BkRUFBTXAw?oc=5",
    "hint": "\"พืชสวนโลกอุดรฯ\" 25 วัน ยอดชมเกือบ 1.8 แสน ดันเศรษฐกิจโต ปลัดเกษตรฯ เผยงานพืชสวนโลกอุดรธานี 2569 ยอดเข้าชมสะสม 25 วันเกือบ 1.8 แสนคน ดันเศรษฐกิจ-ท่องเที่ยวคึกคัก เตรียมจัดกิจกรรมรับเทศกาลและโชว์พรรณไม้หายาก \"พืชสวนโลกอุดรฯ\" 25 วัน ยอดชมเกือบ 1.8 แสน ดันเศรษฐกิจโต",
-   "nb": false
-  },
-  {
-   "feedId": "nb-farm",
-   "category": "เกษตร",
-   "source": "Google News",
-   "publisher": "Facebook",
-   "title": "The Reporters. . [LIVE]: รมช. เกษตรฯ พาชม “มหกรรมพืชสวนโลก“ ก่อนวันลอยกระทง",
-   "link": "https://www.facebook.com/TheReportersTH/videos/live-%E0%B8%A3%E0%B8%A1%E0%B8%8A-%E0%B9%80%E0%B8%81%E0%B8%A9%E0%B8%95%E0%B8%A3%E0%B8%AF-%E0%B8%9E%E0%B8%B2%E0%B8%8A%E0%B8%A1-%E0%B8%A1%E0%B8%AB%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%9E%E0%B8%B7%E0%B8%8A%E0%B8%AA%E0%B8%A7%E0%B8%99%E0%B9%82%E0%B8%A5%E0%B8%81-%E0%B8%81%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%A7%E0%B8%B1%E0%B8%99%E0%B8%A5%E0%B8%AD%E0%B8%A2%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%97%E0%B8%87/1130325039628105/",
-   "summary": "ที่มา: Facebook",
-   "content": "",
-   "imageUrl": "",
-   "published": "2026-11-23T08:00:00+00:00",
-   "glink": "https://news.google.com/rss/articles/CBMigwVBVV95cUxPUEhmUDZiV05EYUhwcTJVY3JTOUwxNnAxWmctX0dBUkx4Qk1GNFVIa0YwMkpnOEgxcWVqQUl1a0hpazdVWWpDOVdUbHI0TnNsZTRqUldEVFZndTF0ZmFSbFRpeFA0TV9uSUZtUS1GejhuUVFBVzloXzloX3dqblQtRTl1cGdyNkEyREh1bVBHc2lXZUR5aFZTME5wdzlWXzdoVnc4VEFyNXBYektpNWNqLTdxYkJMb3RTVWQ3SUZBTXFUeUV2YXhuaUtNaHJyTmtTVWdEUDZwUXkxZW1qSEJrcVZ2TTczbW9VU2dUcEdCa0tUNmlEeHhraWs4OHZmY05KQzUzZ045eFNmcFRfTG13VnNaSTRzbU9BUFNkb0RPNkd1QXFTa3VaZGVQMGRRcVNGQVZfTzhWN3VEVU1xeUQxR0VNdjZpcDVqcmhCazVmXzBRRDRhRDR4Rm9WX2UzVGdyOXp0UmtOcVZLNTYxYjQ2QzlpTzhZRWNwdTJOTGttNkZabXl1VWl2NEVEYlBpZVdXbnE3Nm1aSW84TnJvSXNaOE41Qjd6TVZZS3NyUy1UQ044cHRGZW1tandpQm1wYVc2VzNxelpLVFBCaU1KYXRKZHNBM2pHcFVIbUdKTklRdFY1Z19tbnp3LXBnb2N0dTk5U2s5TWx4d3ppUmJiTm11RVAyWEFucEJodTAwTkk2VjlFUWFfeEpZbDd0Ymc2REpQZVlhanYxUVBqcWI4bTBlTUNmX2NRVDJKeFg2Wnc4NkxFU25oaGkxd28xdUJtSkE5ZllPaXpNcW1zTkthUWdGNHkxWGw3Y0V4ZHVVaDJWcFJVbGVVRUg0b3BFX0pfTlJqSm9R?oc=5",
-   "hint": "Error Facebook",
    "nb": false
   },
   {
@@ -804,21 +789,6 @@
    "category": "ข่าวหนองบัว",
    "source": "Google News",
    "publisher": "LINE TODAY",
-   "title": "ปส.1 บุกตรวจค้น “คาราโอเกะ” ย่านรามคำแหง รวบชาวเวียดนาม 26 ราย พบคีตามีน - ยาอีในร้าน | สวพ.FM91",
-   "link": "https://today.line.me/th/v3/article/eLzVprB",
-   "summary": "ที่มา: LINE TODAY",
-   "content": "",
-   "imageUrl": "https://today-obs.line-scdn.net/0huZkIQ55xKnVWMDcNS61VIm5mJgRlVjB8dARtQ3VgIEZ8HGkqalJ5FnticFlyBmUldgNkFiAzcRIpVD50Og/w1200",
-   "published": "2026-12-16T19:16:12+00:00",
-   "glink": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE43ZDV0NERKa2JGdThFSGEtWHRhWVR5RVpOeGlxSUR3cXFSY09PVnhzOVVYSmZHUndNMU8wSVNIV1VvNTB0VFR4OHRHRmxmVU41NXdSTWZn?oc=5",
-   "hint": "ปส.1 บุกตรวจค้น “คาราโอเกะ” ย่านรามคำแหง รวบชาวเวียดนาม 26 ราย พบคีตามีน - ยาอีในร้าน | สวพ.FM91 | LINE TODAY ปส.1 บุกตรวจค้น “คาราโอเกะ” ย่านรามคำแหง รวบชาวเวียดนาม 26 ราย พบคีตามีน - ยาอีในร้าน ตามนโยบายของนายกรัฐมนตรี นายอนุทิน ชาญวีรกูล กำห... ปส.1 บุกตรวจค้น “คาราโอเกะ” ย่านรามคำแหง รวบชาวเวียดนาม 26 ราย พบคีตามีน - ยาอีในร้าน | สวพ.FM91 | LINE TODAY",
-   "nb": false
-  },
-  {
-   "feedId": "nb-line",
-   "category": "ข่าวหนองบัว",
-   "source": "Google News",
-   "publisher": "LINE TODAY",
    "title": "ตำรวจพัทยาไม่นิ่งเฉย! บุกตรวจวอล์กกิ้งสตรีท รวบเชียร์แขกผีต่างด้าว 9 ราย | สวพ.FM91",
    "link": "https://today.line.me/th/v3/article/peMWnkN",
    "summary": "ที่มา: LINE TODAY",
@@ -887,6 +857,21 @@
    "published": "2026-12-12T09:41:09+00:00",
    "glink": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ONjhOVXZzdVdLQU5hT1ktMS1KVGt5Q1NrQTRsWTlGZTAzTXhrNTItMmlrYklua1I1NDZmZ3VNbnh6Rldvb0xlWF9xQk1fUGZmSUxNSEJ3?oc=5",
    "hint": "มท.สั่ง ทั่วประเทศ เร่งรัดเบิกจ่ายงบลงทุนตามแผนปีงบประมาณ 70-งบ 69 ที่กันไว้เบิกเหลื่อมปี ให้เสร็จภายใน 31 ธ.ค. 69 | MATICHON ONLINE | LINE TODAY มท.สั่งการหัวหน้ากลุ่มจังหวัด ทั่วประเทศ เร่งรัดเบิกจ่ายงบลงทุนตามแผนปีงบประมาณ70-งบ 69 ที่กันไว้เบิกเหลื่อมปี ให้เสร็จภายใน 31 ธ.ค. 69 เพื่อประสิทธิภ... มท.สั่ง ทั่วประเทศ เร่งรัดเบิกจ่ายงบลงทุนตามแผนปีงบประมาณ 70-งบ 69 ที่กันไว้เบิกเหลื่อมปี ให้เสร็จภา",
+   "nb": false
+  },
+  {
+   "feedId": "nb-line",
+   "category": "ข่าวหนองบัว",
+   "source": "Google News",
+   "publisher": "LINE TODAY",
+   "title": "กรุงเทพประกันชีวิต รับรางวัล “กองทุนหน้าใหม่ดีเด่น” ตอกย้ำความใส่ใจในการส่งเสริมการวางแผนการเงินของพนักงาน",
+   "link": "https://today.line.me/th/v3/article/KwvoEaN",
+   "summary": "ที่มา: LINE TODAY",
+   "content": "",
+   "imageUrl": "https://today-obs.line-scdn.net/0h_X6muTk3AHcLFB00NPV_IDNCDAY4chp-KSYcRisRXxUgOEMjNiJTFC4WDlsuIRIjKydHGSZDWEQkdhNzZw/w1200",
+   "published": "2026-12-11T07:30:15+00:00",
+   "glink": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzUklPS19wZXlxcjdPTzMtWnZhMWFGX2RpU2M3N3BZOFU5Ty1OSktPdS1FN3hacmRwczg1ZjRISXRhZi02WUJjWmxPdW5aMUlNYlYwRVdn?oc=5",
+   "hint": "กรุงเทพประกันชีวิต รับรางวัล “กองทุนหน้าใหม่ดีเด่น” ตอกย้ำความใส่ใจในการส่งเสริมการวางแผนการเงินของพนักงาน | Wealthy Thai | LINE TODAY บริษัท กรุงเทพประกันชีวิต จำกัด (มหาชน) โดย นายวิวัฒน์ อมรรัตนพันธ์ (ซ้าย)ผู้บริหารฝ่ายบริหารทรัพยากรบุคคล เป็นตัวแทนรับรางวัล “กองทุนหน้าใหม่ดีเด่น” ... กรุงเทพประกันชีวิต รับรางวัล “กองทุนหน้าใหม่ดีเด่น” ตอกย้ำความใส่ใจในการส่งเสริมการวางแผนการเงินของพนักงาน | We",
    "nb": false
   },
   {
@@ -1021,6 +1006,21 @@
    "imageUrl": "",
    "published": "2026-12-11T11:03:15+00:00",
    "glink": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5RRGRBME43d2Y3RzgwekpKR2JzT013aDR3bl9YbGhjNXhWX2FYUHFaWkQyZnVXSWpFazZ4ZzdCT1lDeTlmcE01YW5kRG5tN0xpdnBDRDFXZFZnQQ?oc=5",
+   "hint": "Attention Required! | Cloudflare",
+   "nb": false
+  },
+  {
+   "feedId": "nb-all",
+   "category": "ข่าวหนองบัว",
+   "source": "Google News",
+   "publisher": "สำนัก สารนิเทศ",
+   "title": "โรงพยาบาลสงขลา จัดโครงการสร้างความตระหนักรู้และการปฏิบัติตามกฎหมายไซเบอร์",
+   "link": "https://pr.moph.go.th/online/index/news/352263",
+   "summary": "ที่มา: สำนัก สารนิเทศ",
+   "content": "",
+   "imageUrl": "",
+   "published": "2026-12-17T08:52:33+00:00",
+   "glink": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4SlJaeVl1dEV0QTIyenNRbjZJbm5BcEFUMzBvdGdwOWtvYWViSExYeFZUY3N0QWs3MXVtYndoYzNpbTBycU1WamY3TFdKZGRvdFJrT0xSRTd5UQ?oc=5",
    "hint": "Attention Required! | Cloudflare",
    "nb": false
   },
