@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T18:38:56.929330+00:00",
+ "updated": "2026-12-19T21:45:43.619072+00:00",
  "items": [
   {
    "feedId": "community-own",
@@ -575,21 +575,6 @@
    "nb": true
   },
   {
-   "feedId": "nb-travel",
-   "category": "ท่องเที่ยว",
-   "source": "Google News",
-   "publisher": "LINE TODAY",
-   "title": "รักชนก ช่วยเที่ยวพืชสวนโลกอุดรฯ จ่ายไปแล้ว 2750 ล้าน ขายตั๋วได้ 7 ล้าน | TOJO NEWS",
-   "link": "https://today.line.me/th/v3/article/PGYw9l8",
-   "summary": "ที่มา: LINE TODAY",
-   "content": "",
-   "imageUrl": "https://today-obs.line-scdn.net/0hry7dIYRFLVYKHTA9KfRSATJLISc5ezdfKHhnYykccm4mMT1QMXh-NSdPenoufm1QKnpiNX8cemJyf2NVPg/w1200",
-   "published": "2026-11-29T08:00:00+00:00",
-   "glink": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE52dk9USkFKeVE3M3FxYUd2cVZKUy1tNFVBNENyQUFCRXZ3X2Y5dEptNU1xdVpOZnk4ejFERTRoVHl5QWtKSVB5TGtYMzMzeVM5cU9YeXhB?oc=5",
-   "hint": "รักชนก ช่วยเที่ยวพืชสวนโลกอุดรฯ จ่ายไปแล้ว 2750 ล้าน ขายตั๋วได้ 7 ล้าน | TOJO NEWS | LINE TODAY รักชนก ช่วยโปรโมท มุมสวยๆ ที่สวนโลกอุดรฯ จ่ายไปแล้ว 2750 ล้าน มาช่วยเพิ่มเอนเกจงานกันหน่อย ผู้สื่อข่าวโตโจ้นิวส์รายงานว่า นางสาวรักชนก ศรีนอก สส.... รักชนก ช่วยเที่ยวพืชสวนโลกอุดรฯ จ่ายไปแล้ว 2750 ล้าน ขายตั๋วได้ 7 ล้าน | TOJO NEWS | LINE TODAY",
-   "nb": false
-  },
-  {
    "feedId": "nb-farm",
    "category": "เกษตร",
    "source": "Google News",
@@ -804,21 +789,6 @@
    "category": "ข่าวหนองบัว",
    "source": "Google News",
    "publisher": "LINE TODAY",
-   "title": "24 ชั่วโมงข่าว 91 ประจำวันที่ 13 ธันวาคม 2569 | สวพ.FM91",
-   "link": "https://today.line.me/th/v3/article/NvMBM7n",
-   "summary": "ที่มา: LINE TODAY",
-   "content": "",
-   "imageUrl": "https://today-obs.line-scdn.net/0hyw9uU5hoJlgEDDsgF6xZDzxaKik3ajxRJm87OiBbe2suIGAMP2t1O3FfKHR5bGhbJGtsbiFbKm0saTEPPA/w1200",
-   "published": "2026-12-13T22:46:37+00:00",
-   "glink": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5KYnVPdGIya05pLW5FS0N3dHZKQVdWSTdEaUZuVU9vdlJrQ0ZON1VOeGpodGQ0VkFlSlhWaThMOHpNWFU4azNwU0h0SlVKWUlPTnNpY2FB?oc=5",
-   "hint": "24 ชั่วโมงข่าว 91 ประจำวันที่ 13 ธันวาคม 2569 | สวพ.FM91 | LINE TODAY 24 ชั่วโมงข่าว 91 ประจำวันที่ 13 ธันวาคม 2569 &amp;gt;&amp;gt; เพลิงไหม้รถสองแถว ถนนพระรามที่ 4 มีผู้บาดเจ็บถูกไฟลวก กู้ภัยช่วยเหลือปฐมพยาบาล... 24 ชั่วโมงข่าว 91 ประจำวันที่ 13 ธันวาคม 2569 | สวพ.FM91 | LINE TODAY",
-   "nb": false
-  },
-  {
-   "feedId": "nb-line",
-   "category": "ข่าวหนองบัว",
-   "source": "Google News",
-   "publisher": "LINE TODAY",
    "title": "สืบสานคุณค่า \"ผ้าไทย\" ใช้ทรัพย์สินทางปัญญาคุ้มครองภูมิปัญญา | Thai PBS",
    "link": "https://today.line.me/th/v3/article/yzOmPVk",
    "summary": "ที่มา: LINE TODAY",
@@ -834,12 +804,27 @@
    "category": "ข่าวหนองบัว",
    "source": "Google News",
    "publisher": "LINE TODAY",
+   "title": "24 ชั่วโมงข่าว 91 ประจำวันที่ 13 ธันวาคม 2569 | สวพ.FM91",
+   "link": "https://today.line.me/th/v3/article/NvMBM7n",
+   "summary": "ที่มา: LINE TODAY",
+   "content": "",
+   "imageUrl": "https://today-obs.line-scdn.net/0hyw9uU5hoJlgEDDsgF6xZDzxaKik3ajxRJm87OiBbe2suIGAMP2t1O3FfKHR5bGhbJGtsbiFbKm0saTEPPA/w1200",
+   "published": "2026-12-13T22:46:37+00:00",
+   "glink": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5KYnVPdGIya05pLW5FS0N3dHZKQVdWSTdEaUZuVU9vdlJrQ0ZON1VOeGpodGQ0VkFlSlhWaThMOHpNWFU4azNwU0h0SlVKWUlPTnNpY2FB?oc=5",
+   "hint": "24 ชั่วโมงข่าว 91 ประจำวันที่ 13 ธันวาคม 2569 | สวพ.FM91 | LINE TODAY 24 ชั่วโมงข่าว 91 ประจำวันที่ 13 ธันวาคม 2569 &amp;gt;&amp;gt; เพลิงไหม้รถสองแถว ถนนพระรามที่ 4 มีผู้บาดเจ็บถูกไฟลวก กู้ภัยช่วยเหลือปฐมพยาบาล... 24 ชั่วโมงข่าว 91 ประจำวันที่ 13 ธันวาคม 2569 | สวพ.FM91 | LINE TODAY",
+   "nb": false
+  },
+  {
+   "feedId": "nb-line",
+   "category": "ข่าวหนองบัว",
+   "source": "Google News",
+   "publisher": "LINE TODAY",
    "title": "สภาพอากาศวันพรุ่งนี้ 19 ธ.ค. ภาคเหนือ-อีสาน อากาศเย็นถึงหนาว 31 จังหวัดยังมีฝน | The Bangkok Insight",
    "link": "https://today.line.me/th/v3/article/DRqLVn8",
    "summary": "ที่มา: LINE TODAY",
    "content": "",
    "imageUrl": "https://today-obs.line-scdn.net/0h_dHdK5fdAEt1HR0JcxZ_HE1LDDpGexpCVyhILFkfDHpdMUIeT3xTKFFJXGcLKRAdVXwaLVUbWitZfUIfHQ/w1200",
-   "published": "2026-12-18T22:31:49+00:00",
+   "published": "2026-12-19T18:54:12+00:00",
    "glink": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE40NVQ0T2M5TUNsaDJsbG1Pc1pXdGRrdWxHN1QyanBJbjVWdHNBS1plYTZaVkRjaER0czE1REVkMTNrY0JRUjc1Nzg3cUVXSTlHckpxUHZR?oc=5",
    "hint": "สภาพอากาศวันพรุ่งนี้ 19 ธ.ค. ภาคเหนือ-อีสาน อากาศเย็นถึงหนาว 31 จังหวัดยังมีฝน | The Bangkok Insight | LINE TODAY สภาพอากาศวันพรุ่งนี้ 19 ธ.ค. ภาคเหนือ-อีสาน อากาศเย็นถึงหนาว ขณะที่ 31 จังหวัดยังมีฝนฟ้าคะนอง ทะเลคลื่นสูง 1-2 เมตร บริเวณที่มีฝนฟ้าคะนองคลื่นสูงมา... สภาพอากาศวันพรุ่งนี้ 19 ธ.ค. ภาคเหนือ-อีสาน อากาศเย็นถึงหนาว 31 จังหวัดยังมีฝน | The Bangkok Insight | LINE TODAY",
    "nb": false
