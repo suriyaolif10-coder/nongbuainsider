@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T21:45:43.619072+00:00",
+ "updated": "2026-12-20T00:10:13.496451+00:00",
  "items": [
   {
    "feedId": "community-own",
@@ -575,6 +575,21 @@
    "nb": true
   },
   {
+   "feedId": "nb-travel",
+   "category": "ท่องเที่ยว",
+   "source": "Google News",
+   "publisher": "kapook.com",
+   "title": "มิลลิ ขอโทษ ปมดราม่าด่าแรง \"ไปก็ไปเป็นภาระ\" แจงสิ่งที่ต้องการสื่อจริง ๆ คือเรื่องนี้.. รูปที่ 9",
+   "link": "https://women.kapook.com/gallery/260937/696960",
+   "summary": "ที่มา: kapook.com",
+   "content": "",
+   "imageUrl": "https://s359.thaicdn.net/pagebuilder/6ed7d8b7-2841-4c37-a221-b97b535eba4e.jpg",
+   "published": "2026-12-19T04:20:38+00:00",
+   "glink": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKWnNpZm5IbkVUVFhDN0pwWXdIREtWQ2RJem8xMXVpSEtVeG9CQ2hyZjF4WTJ2emRfVUNRam9saVZwYW91SHM4b1lhaTQ4OXRBRkEwVGNXZG4tUQ?oc=5",
+   "hint": "มิลลิ ขอโทษ ปมดราม่าด่าแรง \"ไปก็ไปเป็นภาระ\" แจงสิ่งที่ต้องการสื่อจริง ๆ คือเรื่องนี้.. รูปที่ 9 รูปที่ 9 จาก 9 · ภาพจาก Instagram phuckitol มิลลิ ขอโทษแล้ว หลังดราม่าทวีตแรงปม กราดยิงหนองบัวลำภู แจงสิ่งที่ตั้งใจสื่อคือเรื่องนี้ รูปที่ 9",
+   "nb": true
+  },
+  {
    "feedId": "nb-farm",
    "category": "เกษตร",
    "source": "Google News",
@@ -1007,21 +1022,6 @@
    "published": "2026-12-15T04:31:40+00:00",
    "glink": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNRWFfOURjdGcwR0xFYXlDOXZjUlNLTnREZlpUVGFwZU0tNUdsM1lFWVQ4eEh1MG9LS3NJRUlKN3pxbjFFYXVUajlQbm1pWXdXQUtWbU9CMXV5NWxTa0JGdzhzRW9xVFBCaUZHWDEwaWhiM3FqdjRTX2YxMkVRYlF6SER5UFNTal9RLUZhSWxJeTExNV90LWdCdHo4NkVWYkhpNDFJSXFDSDk2bzNDcWFxNEZnTktvM0stMkVoM1NPSHpVVTRNS0VKMnNZYzk4RDVuY0VZNkdZWEd1V21tN3RwQ0lKbnZvOXUyWFhjRklDUHBONGdsZzZJZEdqaFFkU0QwcEdjRnp2NzJwMGdHcDhFYzkyTUpGdGJXTDFsZUx3MzZUX19vTFR5emRRTmNyaEJwQ0dGaWNfTUVSUHU0SlBRRk1Tbw?oc=5",
    "hint": "Attention Required! | Cloudflare",
-   "nb": false
-  },
-  {
-   "feedId": "nb-all",
-   "category": "ข่าวหนองบัว",
-   "source": "Google News",
-   "publisher": "NBT CONNEXT",
-   "title": "ภาคอีสาน อุณหภูมิลด 4–6 องศาเซลเซีย เหนือ-กลาง-ตะวันออก-กทม.และปริมณฑล ลด 2–5 องศาเซลเซียส",
-   "link": "https://thainews.prd.go.th/thainews/news/view/2562328/?bid=1",
-   "summary": "ที่มา: NBT CONNEXT",
-   "content": "",
-   "imageUrl": "https://nnt-storage-thainews.prd.go.th/media-news/raw/2026/12/19/772f0fd10ef672aad911a45e6029d3ad.jpg",
-   "published": "2026-12-19T09:37:18+00:00",
-   "glink": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zM2x6bEYtLURzSC1fQUFBQ002Tkd5VVp2bERUX2h6T3RoRE15MHRhYkF3N1lSQUEtQVNuVlhVRHVkMVhFeHhFZV9XNGZNR0UzZ012MHU5WTdZcl91ZUVySUcxUmNJSTVpVF9OXw?oc=5",
-   "hint": "NBT CONNEXT - ภาคอีสาน อุณหภูมิลด 4–6 องศาเซลเซีย เหนือ-กลาง-ตะวันออก-กทม.และปริมณฑล ลด 2–5 องศาเซลเซียส NBT CONNEXT NBT CONNEXT - ภาคอีสาน อุณหภูมิลด 4–6 องศาเซลเซีย เหนือ-กลาง-ตะวันออก-กทม.และปริมณฑล ลด 2–5 องศาเซลเซียส",
    "nb": false
   },
   {
