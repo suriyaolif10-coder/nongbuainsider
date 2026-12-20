@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T05:19:04.423595+00:00",
+ "updated": "2026-12-20T10:56:53.694344+00:00",
  "items": [
   {
    "feedId": "community-own",
@@ -158,21 +158,6 @@
    "feedId": "nb-mueang",
    "category": "อ.เมือง",
    "source": "Google News",
-   "publisher": "สมาคมกีฬาวอลเลย์บอลแห่งประเทศไทย",
-   "title": "อนุบาลวานรนิวาส ควง ชุมชนหนองแสงโนนสว่าง คว้าแชมป์ ชายหาด ยูโร่เค้ก 12 ปี รอบคัดเลือกตัวแทนภาคตะวันออกเฉียงเหนือ",
-   "link": "https://volleyball.or.th/volley/30082",
-   "summary": "ที่มา: สมาคมกีฬาวอลเลย์บอลแห่งประเทศไทย",
-   "content": "",
-   "imageUrl": "",
-   "published": "2026-11-24T08:00:00+00:00",
-   "glink": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9sb2N3amk5MVlabFpTV1ItR3h4SGt0YkRSWnlmTjcxXzItUC1yb0l0REN3b05ndWl4dzJ4Wjh1UExuaWZvY2paeVBQaGNlQQ?oc=5",
-   "hint": "สมาคมกีฬาวอลเลย์บอลแห่งประเทศไทย – อนุบาลวานรนิวาส ควง ชุมชนหนองแสงโนนสว่าง คว้าแชมป์ ชายหาด ยูโร่เค้ก 12 ปี รอบคัดเลือกตัวแทนภาคตะวันออกเฉียงเหนือ",
-   "nb": false
-  },
-  {
-   "feedId": "nb-mueang",
-   "category": "อ.เมือง",
-   "source": "Google News",
    "publisher": "Grab",
    "title": "15 ที่เที่ยวหนองบัวลำภู หอยหิน 150 ล้านปี ภูเก้า ภูพานคำ",
    "link": "https://www.grab.com/th/blog/%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B9%80%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%A7%E0%B8%AB%E0%B8%99%E0%B8%AD%E0%B8%87%E0%B8%9A%E0%B8%B1%E0%B8%A7%E0%B8%A5%E0%B8%B3%E0%B8%A0%E0%B8%B9/",
@@ -183,6 +168,21 @@
    "glink": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOdnJQVWVmMXB2U0NUbVRmVGV3TDNzWjJDZjFGUnY1VDdVelNVcVN0NUsya3JzWVZldzVRcDNjbTFWNG5HRTRUelBnUVYyanE3MEVmZVJ0ZXo0RTFKWFlYbS1ocVFtbm5RejVSZnppRjluX1gwakl5S2ZvbHhrcWtVS2FET3BnVDRLU2ZWOTQwT19LZURzMFpfeHFYajdwYlNKdTFNZ0JtR3BKT1U3bGpKbTk3LVA5OHdJbS0tMHJORWFPZkNUN1ZSUXdVU05FbzBrOUlpVU5YZzA4alpiQXVqTl8wZ01hX2lHdmVtdE1neGJwZS1pU2V4cW9Oc1E1bHA3ckN4VXJIa2xBR3BWM2tRLXR5bDFkZkZRSDJCTXF2X1Z0aTBZU3lSVm95S2ktSTRRdm5DSw?oc=5",
    "hint": "15 ที่เที่ยวหนองบัวลำภู หอยหิน 150 ล้านปี ภูเก้า ภูพานคำ | Grab TH รวม 15 ที่เที่ยวหนองบัวลำภู ทั้งหอยหิน 150 ล้านปี ภูเก้า-ภูพานคำ วัดถ้ำกลองเพล และถ้ำเอราวัณ พร้อมวิธีเดินทาง 15 ที่เที่ยวหนองบัวลำภู หอยหิน 150 ล้านปี ภูเก้า ภูพานคำ | Grab TH",
    "nb": true
+  },
+  {
+   "feedId": "nb-mueang",
+   "category": "อ.เมือง",
+   "source": "Google News",
+   "publisher": "DMC.tv",
+   "title": "วันที่ 24 พฤศจิกายน พ.ศ. 2569 พิธีทอดกฐินสามัคคีทั่วไทย 30,000 วัด โดยคณะศิษยานุศิษย์ บูชาธรรม 82 ปี หลวงพ่อธัมมชโย ณ วัดเขาแก้ว อำเภอโพธิ์ทอง อ่างทอง",
+   "link": "https://www.dmc.tv/photo/7260",
+   "summary": "ที่มา: DMC.tv",
+   "content": "",
+   "imageUrl": "https://image-gallery.dmc.tv/uploads/thumbnail_photo072_8287665051_7afe72359a04bcd1eac404d1520afc1a5b4aa152a478b1f24e899d384e1594df_a219470ab8.jpg",
+   "published": "2026-12-19T14:44:21+00:00",
+   "glink": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1sWVA1d25yYVRHQnFxenJBZDZQV3JOeXB5WDVKSmI5SUdFeE9sTzQ0cFNocF9peUtpdDRxTUV3WkVTc3c?oc=5",
+   "hint": "วันที่ 24 พฤศจิกายน พ.ศ. 2569 พิธีทอดกฐินสามัคคีทั่วไทย 30,000 วัด โดยคณะศิษยานุศิษย์ บูชาธรรม 82 ปี หลวงพ่อธัมมชโย ณ วัดเขาแก้ว อำเภอโพธิ์ทอง อ่างทอง ประธานสงฆ์ เจ้าอธิการวรวิทย์ ปัญญาวุโธ ประธานนำกล่าวถวายผ้าไตร กัลฯเรืองสุนทร จ้อยบรรดิษฐ์ กัลฯเกศิณี ร วันที่ 24 พฤศจิกายน พ.ศ. 2569 พิธีทอดกฐินสามัคคีทั่วไทย 30,000 วัด โดยคณะศิษยานุศิษย์ บูชาธรรม 82 ปี หลวงพ่อธัมมชโย ณ วัดเขาแก้ว อำเภอโพธิ์ทอง อ่",
+   "nb": false
   },
   {
    "feedId": "nb-mueang",
@@ -248,6 +248,21 @@
    "feedId": "nb-naklang",
    "category": "นากลาง",
    "source": "Google News",
+   "publisher": "มติชนออนไลน์",
+   "title": "บุกค้นบ้านใน หนองบัวลำภู จับชายวัย 41 มีอาวุธสงคราม ปืน-ระเบิด อื้อ",
+   "link": "https://www.matichon.co.th/local/news_5992134",
+   "summary": "ที่มา: มติชนออนไลน์",
+   "content": "",
+   "imageUrl": "https://www.matichon.co.th/wp-content/uploads/2026/11/04524.jpg",
+   "published": "2026-11-27T08:00:00+00:00",
+   "glink": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE16dHdvX0NPMGhWSVVlVHdsc3llRUthbV9UM0l4SXB4S1VXdUZGSnhVWFVHaVRRWTBRUWJaaVZaV2hrczZ6MGVDZjBTRVNtQVdJZjd2WnBPbnk?oc=5",
+   "hint": "บุกค้นบ้านใน หนองบัวลำภู จับชายวัย 41 มีอาวุธสงคราม ปืน-ระเบิด อื้อ เมื่อวันที่ 27 พฤศจิกายน พล.ต.ท.ทินกร รังมาตย์ ผบช.สอท. สั่งการให้ พล.ต.ต.คมกฤช สุขไทย ผบก.สอท.5 พ.ต.อ.บัญชา ศรีสุข รอง ผบก.สอท.5 พ.ต.อ.เอกวีร์ พงศ์สร้อยเพชร บุกค้นบ้านใน หนองบัวลำภู จับชายวัย 41 มีอาวุธสงคราม ปืน-ระเบิด อื้อ",
+   "nb": true
+  },
+  {
+   "feedId": "nb-naklang",
+   "category": "นากลาง",
+   "source": "Google News",
    "publisher": "เดลินิวส์",
    "title": "กลุ่มไลน์! ตร.ไซเบอร์-หนองบัวลำภู บุกบ้านรวบหนุ่ม 41 ยึด ปืน-กระสุน-ระเบิด",
    "link": "https://www.dailynews.co.th/news/6396830/",
@@ -272,21 +287,6 @@
    "published": "2026-12-13T18:32:49+00:00",
    "glink": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE45c0RlYXNSVVRrSUh6VVR5WVdQNXh3MU81UWM0bHdLWGxJWWg0elZoLTJMUURqSjhGbDNOQjdDVkJib2E4dGN3ZWVoZVo0U2IydE9CLWln?oc=5",
    "hint": "อุบัติเหตุ รถซาเล้ง เกี่ยวกับรถบรรทุกสินค้าเกษตร ก่อนถึงรถกระบะ วิ่งสวนมาชนยับ มีผู้เสียชีวิตในที่เกิดเหตุ จ.หนองบัวลำภู | สวพ.FM91 | LINE TODAY รถซาเล้ง เกี่ยวกับรถบรรทุกสินค้าเกษตร ก่อนถึงรถกระบะ วิ่งสวนมาชนยับ มีผู้เสียชีวิตในที่เกิดเหตุ จ.หนองบัวลำภู วันที่ 13 ธันวาคม 2569 เวลา 19.00 น. กู้... อุบัติเหตุ รถซาเล้ง เกี่ยวกับรถบรรทุกสินค้าเกษตร ก่อนถึงรถกระบะ วิ่งสวนมาชนยับ มีผู้เสียชีวิตในที่เกิ",
-   "nb": true
-  },
-  {
-   "feedId": "nb-naklang",
-   "category": "นากลาง",
-   "source": "Google News",
-   "publisher": "COP'S Magazine",
-   "title": "ตร.ไซเบอร์บุกทลายคลังแสงเมืองหนองบัวฯ รวบหนุ่มใหญ่ซุกปืนสงคราม-ระเบิดสังหารอื้อ อ้างชอบสะสม",
-   "link": "https://www.cops-magazine.com/topic/160573/",
-   "summary": "ที่มา: COP'S Magazine",
-   "content": "",
-   "imageUrl": "https://www.cops-magazine.com/wp-content/uploads/2026/11/Point-Blur_Nov272026_121244.jpg",
-   "published": "2026-11-27T08:00:00+00:00",
-   "glink": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1hTW1kcnd5aFRzQnNvSmU3YkNjZ0UtWDNiUzFjZWJjT1lnUkJmeXBjd1F2dHFIdHJ0RnF5aEZEQzBsSTlHNXlRLXlqQUpBY0MzRTZGdHlB?oc=5",
-   "hint": "ตร.ไซเบอร์บุกทลายคลังแสงเมืองหนองบัวฯ รวบหนุ่มใหญ่ซุกปืนสงคราม-ระเบิดสังหารอื้อ อ้างชอบสะสม - COP'S Magazine เมื่อวันที่ 27 พ.ย. 69 พล.ต.ท.ทินกร รังมาตย์ ผบช.สอท. ส […] ตร.ไซเบอร์บุกทลายคลังแสงเมืองหนองบัวฯ รวบหนุ่มใหญ่ซุกปืนสงคราม-ระเบิดสังหารอื้อ อ้างชอบสะสม - COP'S Magazine",
    "nb": true
   },
   {
@@ -318,21 +318,6 @@
    "glink": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBTbnR1WkJBelo5UjNIUFUtUmdiMEhSOWpyVzctdXgxUGhkWkpUcXl4bmhRdUM5ZldnNllGeHY0ZGhIQ3pkejVCTGUzb1VUbTd0ZTBxb1kwRGd2b0pXX2xtelZHcXNfUQ?oc=5",
    "hint": "Just a moment...",
    "nb": false
-  },
-  {
-   "feedId": "nb-naklang",
-   "category": "นากลาง",
-   "source": "Google News",
-   "publisher": "ข่าวสด",
-   "title": "บุกจับ ชายวัย 41 ปี อ้างชื่นชอบอาวุธ ซื้อสะสม ปืนสงคราม ระเบิด กระสุน อื้อ",
-   "link": "https://www.khaosod.co.th/around-thailand/news_10485832",
-   "summary": "ที่มา: ข่าวสด",
-   "content": "",
-   "imageUrl": "https://www.khaosod.co.th/wpapp/uploads/2026/11/GUN-6.jpg",
-   "published": "2026-11-27T08:00:00+00:00",
-   "glink": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1LTUN5QXYyamdSTDJtQzBBUGM2VVg5ZEJDWldGOW02Y0o4b2syc2cxeVhyTGdfejdFX2xXVzJ1MXFXRjVTU19sT01ldWJpa3dId0F0S0N0QmhJZjMxbG1PRDRKVHRxdw?oc=5",
-   "hint": "บุกจับ ชายวัย 41 ปี อ้างชื่นชอบอาวุธ ซื้อสะสม ปืนสงคราม ระเบิด กระสุน อื้อ ตำรวจไซเบอร์ บุกจับ ชายวัย 41 ปี ชาวหนองบัวลำภู อ้างชื่นชอบอาวุธ ซื้อสะสม ปืนสงคราม ระเบิด กระสุน เป็นจำนวนมาก ถูกส่งดำเนินคดี บุกจับ ชายวัย 41 ปี อ้างชื่นชอบอาวุธ ซื้อสะสม ปืนสงคราม ระเบิด กระสุน อื้อ",
-   "nb": true
   },
   {
    "feedId": "nb-nonsang",
@@ -473,16 +458,16 @@
    "feedId": "nb-sribunruang",
    "category": "ศรีบุญเรือง",
    "source": "Google News",
-   "publisher": "komchadluek",
-   "title": "ห่วง \"มนต์แคน แก่นคูน\" ป่วยกะทันหัน เข้ารับการรักษาเป็นการเร่งด่วน",
-   "link": "https://www.komchadluek.net/entertainment/627095",
-   "summary": "ที่มา: komchadluek",
+   "publisher": "มติชนออนไลน์",
+   "title": "สลด! เก๋งเสียหลักพุ่งชนเสาไฟฟ้า อัดก๊อบปี้หลวงพ่อวัย 69 ปี ดับคาซาก",
+   "link": "https://www.matichon.co.th/region/news_6015318",
+   "summary": "ที่มา: มติชนออนไลน์",
    "content": "",
-   "imageUrl": "https://media.komchadluek.net/uploads/images/md/2026/12/Cn3TRziEDudbgg1y3LCx.webp",
-   "published": "2026-12-19T09:02:00+00:00",
-   "glink": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBlWEVUSmpBWmk4X3ZMT29hYlV2UkRHZGdYbEJLS3lPNEVQd3pNN1F0WFphWFJMaVVDVmN2ZVJsOElhQm1mWk84N3VCOUxpWEp4RW9WMFRYd2ZoZ1lB?oc=5",
-   "hint": "ห่วง \"มนต์แคน แก่นคูน\" ป่วยกะทันหัน เข้ารับการรักษาเป็นการเร่งด่วน แฟนเพลงห่วง \"มนต์แคน แก่นคูน\" GMM MUSIC แจ้งอาการป่วยกะทันหัน ต้องเข้ารับการรักษาตัวที่โรงพยาบาลเป็นการเร่งด่วน ห่วง \"มนต์แคน แก่นคูน\" ป่วยกะทันหัน เข้ารับการรักษาเป็นการเร่งด่วน | คมชัดลึก",
-   "nb": false
+   "imageUrl": "https://www.matichon.co.th/wp-content/uploads/2026/12/kenchonn2.jpg",
+   "published": "2026-12-15T12:25:07+00:00",
+   "glink": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8zdnJ5RE4wTnNPREdsR1AtcFBCQjI3eTNqZUdxeDBURnhOZDE3a2JBYmFsX1l0MWxMaWtlYTh5cXNNRkkxNjlLRE9pMFU2a2lpRTNuNnV2SC1nQQ?oc=5",
+   "hint": "สลด! เก๋งเสียหลักพุ่งชนเสาไฟฟ้า อัดก๊อบปี้หลวงพ่อวัย 69 ปี ดับคาซาก เมื่อวันที่ 15 ธันวาคม ผู้สื่อข่าวรายงานจาก จ.หนองบัวลำภู ว่า เกิดอุบัติเหตุรถยนต์เสียหลักพุ่งชนเสาไฟฟ้า บริเวณใกล้เคียงโรงงานปลาร้าแม่เหรียญ ต.เมืองใหม่ สลด! เก๋งเสียหลักพุ่งชนเสาไฟฟ้า อัดก๊อบปี้หลวงพ่อวัย 69 ปี ดับคาซาก",
+   "nb": true
   },
   {
    "feedId": "nb-suwannakhuha",
@@ -638,6 +623,21 @@
    "feedId": "nb-farm",
    "category": "เกษตร",
    "source": "Google News",
+   "publisher": "ch7.com",
+   "title": "ป.ป.ช. หนองบัวลำภู ลุยตรวจโครงการน้ำบาดาลฯ พบจุดชำรุดทิ้งร้าง-น้ำไม่พอใช้ เร่งประสานหน่วยงานแก้ไข | CH7ON - Watch Dramas, Series, Movies, Sports & Entertainment | Replay TV Shows & Live Football Streaming | CH7ON",
+   "link": "https://www.ch7.com/th/article/181874/",
+   "summary": "ที่มา: ch7.com",
+   "content": "",
+   "imageUrl": "",
+   "published": "2026-12-01T08:00:00+00:00",
+   "glink": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBmQnFfd1hrbHhnTHpsRFRSSlNTbW4yYVZWWDFPWGVJZFd3bElDcUotSlQyWFB5QmZCRlJ5dFpoNTJwSjdfX3RkSWJwbWphMXM?oc=5",
+   "hint": "",
+   "nb": true
+  },
+  {
+   "feedId": "nb-farm",
+   "category": "เกษตร",
+   "source": "Google News",
    "publisher": "ข่าวสด",
    "title": "“สหกรณ์สุโขทัย” เชื่อมแปลงผักสู่โมเดิร์นเทรด วางแผนตามตลาด ผักขายได้–รายได้หมุนเวียน",
    "link": "https://www.khaosod.co.th/technologychaoban/how-to/tips/article_343821",
@@ -677,21 +677,6 @@
    "published": "2026-12-18T09:46:59+00:00",
    "glink": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1HYlhEVUMxNWxzdzJ0NWU2NVZYQ3JadkJwenB1OEFFUV9lT3FwRVdReVlfQThRTXgwRkRwc1BFd2hSWHFrcTk4NzNWejBVcjRBM0NIb1ZqZ0FMclZMSXptNEZzUGk?oc=5",
    "hint": "โพสต์ทั้งหมด | ผู้ตรวจราชการ สธ. ลงพื้นที่หนองบัวลำภู ติดตามนโยบาย “70 ปี ไม่มีคิว” มุ่งลดเวลารอผู้ป่วยไม่เกิน 2 ชั่วโมง | LINE TODAY 0โพสต์ | ไปคุยกันต่อ | ผู้ตรวจราชการ สธ. ลงพื้นที่หนองบัวลำภู ติดตามนโยบาย “70 ปี ไม่มีคิว” มุ่งลดเวลารอผู้ป่วยไม่เกิน 2 ชั่วโมง... โพสต์ทั้งหมด | ผู้ตรวจราชการ สธ. ลงพื้นที่หนองบัวลำภู ติดตามนโยบาย “70 ปี ไม่มีคิว” มุ่งลดเวลารอผู้ป่วยไม่เกิน 2 ชั่วโมง | LINE TODAY",
-   "nb": true
-  },
-  {
-   "feedId": "nb-line",
-   "category": "ข่าวหนองบัว",
-   "source": "Google News",
-   "publisher": "LINE TODAY",
-   "title": "สลด! เก๋งเสียหลักพุ่งชนเสาไฟฟ้า อัดก๊อบปี้หลวงพ่อวัย 69 ปี ดับคาซาก | MATICHON ONLINE",
-   "link": "https://today.line.me/th/v3/article/NvM98V8",
-   "summary": "ที่มา: LINE TODAY",
-   "content": "",
-   "imageUrl": "https://today-obs.line-scdn.net/0h0dnRzdYNb0tTK3INGp4QHGt9YzpgTXVCcUUgfX8uOS59By9Oax08KHEvYWd3TCBKcx8hLSUpNnh8HXwaOg/w1200",
-   "published": "2026-12-15T14:03:27+00:00",
-   "glink": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8tYjhWbjkzaTFYTUtxRFhISjQwVndEc0Y5bWplU1JfMTJma240VTJ5ZDlRbVkxNktGdzFKT3EtOEVsWkhUdEhhc1NfeHZLYVA3eDBRdTZR?oc=5",
-   "hint": "สลด! เก๋งเสียหลักพุ่งชนเสาไฟฟ้า อัดก๊อบปี้หลวงพ่อวัย 69 ปี ดับคาซาก | MATICHON ONLINE | LINE TODAY สลด! เก๋งเสียหลักพุ่งชนเสาไฟฟ้า อัดก๊อบปี้หลวงพ่อวัย 69 ปี ดับคาซาก เมื่อวันที่ 15 ธันวาคม ผู้สื่อข่าวรายงานจาก จ.หนองบัวลำภู ว่า เกิดอุบัติเหตุรถยนต์เสียห... สลด! เก๋งเสียหลักพุ่งชนเสาไฟฟ้า อัดก๊อบปี้หลวงพ่อวัย 69 ปี ดับคาซาก | MATICHON ONLINE | LINE TODAY",
    "nb": true
   },
   {
@@ -752,6 +737,21 @@
    "published": "2026-12-18T08:09:33+00:00",
    "glink": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWlZrYlRtWlEweW9EN3AzVE1pdFhOcnByWVpKbXBmWkZkejhoUkU4X2pOem1BVXpaQWJJbjlUbWVmbC1XVG5BbGp2OTBtbmZqQ1QzV0RMYllRdUswWDFhS0Y4VlNXR3hMMXc2b2Q2bzB6dkF0MDVmamMzTnJrbHp0REt0WVhmWkk?oc=5",
    "hint": "นครพนมพร้อม 100%! เซียนพระแห่จอง 600 แผง ชวนชมงานประกวดพระเครื่องระดับชาติ 19-20 ธ.ค. | 77kaoded | LINE TODAY นครพนมพร้อม 100% เป็นเจ้าภาพงานประกวดพระเครื่องระดับประเทศ ณ วิทยาลัยธาตุพนม วันที่ 19-20 ธันวาคม 2569 เซียนพระชื่อดังกว่า 600 แผง จองพื้นที่เ... นครพนมพร้อม 100%! เซียนพระแห่จอง 600 แผง ชวนชมงานประกวดพระเครื่องระดับชาติ 19-20 ธ.ค. | 77kaoded | LINE TODAY",
+   "nb": false
+  },
+  {
+   "feedId": "nb-line",
+   "category": "ข่าวหนองบัว",
+   "source": "Google News",
+   "publisher": "LINE TODAY",
+   "title": "รถพ่วงเบรกแตก! พุ่งชนแบริเออร์พลิกคว่ำ ทับเก๋งเสียหาย บน ทล.304 ปราจีนบุรี | 77kaoded",
+   "link": "https://today.line.me/th/v3/article/PGYVaMr",
+   "summary": "ที่มา: LINE TODAY",
+   "content": "",
+   "imageUrl": "https://today-obs.line-scdn.net/0hlA4SnxgZM24JKi4WU39MOTF8Px86TClnK0t8DX8saQtxBnc-NUpgDSgtb0J0EndtKRsrWCR_PloiGXA4PA/w1200",
+   "published": "2026-12-14T03:16:33+00:00",
+   "glink": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zUFVqTlBSd095WC1ZMmJBU1BUTmRoZDFMTUpCd1JWY3JPc2x2dGRLTHdjSWRfOTFhTXNzaGlobWFUTGx5T2ltYnJSLWRDNGotLUhLa3hn?oc=5",
+   "hint": "รถพ่วงเบรกแตก! พุ่งชนแบริเออร์พลิกคว่ำ ทับเก๋งเสียหาย บน ทล.304 ปราจีนบุรี | 77kaoded | LINE TODAY ปราจีนบุรี - เกิดอุบัติเหตุรถบรรทุกพ่วงเบรกขัดข้อง พุ่งชนแบริเออร์พลิกคว่ำ ทล.304 กม.210+100 ขาเข้า เมื่อวันที่ 13 ธ.ค.69 ผู้สื่อข่าวรายงานว่า ตำรวจทา... รถพ่วงเบรกแตก! พุ่งชนแบริเออร์พลิกคว่ำ ทับเก๋งเสียหาย บน ทล.304 ปราจีนบุรี | 77kaoded | LINE TODAY",
    "nb": false
   },
   {
@@ -834,29 +834,14 @@
    "category": "ข่าวหนองบัว",
    "source": "Google News",
    "publisher": "LINE TODAY",
-   "title": "สภาพอากาศวันพรุ่งนี้ 19 ธ.ค. ภาคเหนือ-อีสาน อากาศเย็นถึงหนาว 31 จังหวัดยังมีฝน | The Bangkok Insight",
-   "link": "https://today.line.me/th/v3/article/DRqLVn8",
+   "title": "TCAS70 รอบ 2 ม.เกษตรศาสตร์ เปิด 12 โครงการ สมัคร 15–22 มี.ค. 70 | Eduzones",
+   "link": "https://today.line.me/th/v3/article/x26z2oG",
    "summary": "ที่มา: LINE TODAY",
    "content": "",
-   "imageUrl": "https://today-obs.line-scdn.net/0h_dHdK5fdAEt1HR0JcxZ_HE1LDDpGexpCVyhILFkfDHpdMUIeT3xTKFFJXGcLKRAdVXwaLVUbWitZfUIfHQ/w1200",
-   "published": "2026-12-20T01:59:12+00:00",
-   "glink": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE40NVQ0T2M5TUNsaDJsbG1Pc1pXdGRrdWxHN1QyanBJbjVWdHNBS1plYTZaVkRjaER0czE1REVkMTNrY0JRUjc1Nzg3cUVXSTlHckpxUHZR?oc=5",
-   "hint": "สภาพอากาศวันพรุ่งนี้ 19 ธ.ค. ภาคเหนือ-อีสาน อากาศเย็นถึงหนาว 31 จังหวัดยังมีฝน | The Bangkok Insight | LINE TODAY สภาพอากาศวันพรุ่งนี้ 19 ธ.ค. ภาคเหนือ-อีสาน อากาศเย็นถึงหนาว ขณะที่ 31 จังหวัดยังมีฝนฟ้าคะนอง ทะเลคลื่นสูง 1-2 เมตร บริเวณที่มีฝนฟ้าคะนองคลื่นสูงมา... สภาพอากาศวันพรุ่งนี้ 19 ธ.ค. ภาคเหนือ-อีสาน อากาศเย็นถึงหนาว 31 จังหวัดยังมีฝน | The Bangkok Insight | LINE TODAY",
-   "nb": false
-  },
-  {
-   "feedId": "nb-line",
-   "category": "ข่าวหนองบัว",
-   "source": "Google News",
-   "publisher": "LINE TODAY",
-   "title": "ฝนมาก่อน! พยากรณ์อากาศวันนี้ 19 ธันวาคม 2569 ตอนบนฝนบางพื้นที่ ก่อนอากาศเย็นลงและมีลมแรง",
-   "link": "https://today.line.me/th/v3/article/7NrwMwJ",
-   "summary": "ที่มา: LINE TODAY",
-   "content": "",
-   "imageUrl": "https://today-obs.line-scdn.net/0h9Frgbe1qZmlPHnsrqu8ZPndIahh8eHxgbSssDGkdbQtqMnU-cHs1Cm8cOEUyLCM7byx8Bz0eb15qKyA_dg/w1200",
-   "published": "2026-12-19T02:21:28+00:00",
-   "glink": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1UTElIRWd1OGtSSkFsQUNNVWh6U0QxYVN3MEtSOHlScE04bmc3a1hteFZVSjh2QVZ5NS01VTByRDFlTzdPN0QxN2V0ZzZMeUJMUVJ2VWZR?oc=5",
-   "hint": "ฝนมาก่อน! พยากรณ์อากาศวันนี้ 19 ธันวาคม 2569 ตอนบนฝนบางพื้นที่ ก่อนอากาศเย็นลงและมีลมแรง | สยามนิวส์ | LINE TODAY กรมอุตุนิยมวิทยาออกพยากรณ์อากาศประจำวันที่ 19 ธันวาคม 2569 เวลา 05:00 น. สำหรับช่วง 24 ชั่วโมง ตั้งแต่ 06:00 น. วันนี้ ถึง 06:00 น. วันพรุ่งนี้ โ... ฝนมาก่อน! พยากรณ์อากาศวันนี้ 19 ธันวาคม 2569 ตอนบนฝนบางพื้นที่ ก่อนอากาศเย็นลงและมีลมแรง | สยามนิวส์ | LINE TODAY",
+   "imageUrl": "https://today-obs.line-scdn.net/0hnbFwA8MUMU17DiwNGKBOGkNYPTxIaCtEWTwqLlhcbShfInMfEG5iLltcPWFfNiQcW2l3I14IanRTO3MTQg/w1200",
+   "published": "2026-12-20T06:05:50+00:00",
+   "glink": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHQ1hZeDFNcVpBRjRYcEhhRnA5aWF2RERoYlY4ZGdha3JwcmRvcm9NNEFsSDNlSElpYVBTck1rOGl0dlVOakI0QXlreWczMi10VGJKMnFB?oc=5",
+   "hint": "TCAS70 รอบ 2 ม.เกษตรศาสตร์ เปิด 12 โครงการ สมัคร 15–22 มี.ค. 70 | Eduzones | LINE TODAY DEK70 เตรียมตัว! ม.เกษตรศาสตร์ เปิด TCAS70 รอบ 2 Quota รวม 12 โครงการ สมัคร 15–22 มี.ค. 2570 เช็กคุณสมบัติและเกณฑ์คัดเลือกก่อนสมัคร มหา... TCAS70 รอบ 2 ม.เกษตรศาสตร์ เปิด 12 โครงการ สมัคร 15–22 มี.ค. 70 | Eduzones | LINE TODAY",
    "nb": false
   },
   {
@@ -903,6 +888,21 @@
    "glink": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBVSzJPXzJZY3Y0Y21iUzFnZ3hULWxpVkNPblI0WWl2aW1USjQxbUNkUzJycDk3amRZeDZ4WkRyRVdleE15R2ZoWk93d1c2cGswWDFzeTJXd3J3T3NpdXc?oc=5",
    "hint": "\"à¸ à¸¹à¸à¸²à¸à¸à¹à¸­à¸¢ à¸¡à¸´à¸§à¸ªà¸´à¸ à¹à¸à¸ªà¸à¸´à¸§à¸±à¸¥\" à¸à¸±à¸à¹à¸à¹à¸¡ \"à¹à¸à¸µà¸¢à¸à¹à¸à¹à¸¥à¸°à¸§à¸²à¸à¸´à¸ â à¸«à¸¡à¸­à¸¥à¸³à¸à¸²à¸à¹à¸¥à¹à¸²à¸à¸±à¸à¹à¸à¸´à¸à¸¨à¸´à¸¥à¸à¹ â à¹à¸à¸à¸à¹ à¸­à¸ à¸´à¸§à¸±à¸à¸à¹\" 18â20 à¸.à¸.à¸à¸µà¹ à¸à¸¡à¸à¸£à¸µ! à¸ à¸¹à¸à¸²à¸à¸à¹à¸­à¸¢ à¸¡à¸´à¸§à¸ªà¸´à¸ à¹à¸à¸ªà¸à¸´à¸§à¸±à¸¥ à¸à¸£à¸±à¹à¸à¸à",
    "nb": false
+  },
+  {
+   "feedId": "nb-all",
+   "category": "ข่าวหนองบัว",
+   "source": "Google News",
+   "publisher": "thailandplus",
+   "title": "ผ้าขิดสลับหมี่หนองบัวลำภู (3)",
+   "link": "https://www.thailandplus.tv/archives/1077908/%E0%B8%9C%E0%B9%89%E0%B8%B2%E0%B8%82%E0%B8%B4%E0%B8%94%E0%B8%AA%E0%B8%A5%E0%B8%B1%E0%B8%9A%E0%B8%AB%E0%B8%A1%E0%B8%B5%E0%B9%88%E0%B8%AB%E0%B8%99%E0%B8%AD%E0%B8%87%E0%B8%9A%E0%B8%B1%E0%B8%A7-13",
+   "summary": "ที่มา: thailandplus",
+   "content": "",
+   "imageUrl": "https://www.thailandplus.tv/wp-content/uploads/2026/12/ผ้าขิดสลับหมี่หนองบัวลำภู-3.jpg",
+   "published": "2026-12-19T09:41:08+00:00",
+   "glink": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxPYzU5TDhwSDFPWi1TbzItZHNiN3FJZ1RUVUV6Y0ZNQlgxeDBXRWdGd0VqcEVZX1NDM3EwVnpBeF9LaTBpVVItdU5JTTFUZ1J6TmxIbDdVYUFVcnVfdUktcnhjdXFWVUxYeFljcGJZU2Q1SEF1UTVzTGt3VVlvRkhmRXRoRDRiUkVqVERsT3NIZXY1TVNTemF0VFdFMEQwR2pCN1h0cEoycmp2dkF4cFM1OERDZmZ2UDV5ZVdfbjQ5WTAxTVF0WnNvLUFHTXpwdE5VZGFUWlp1Yi03MVJlU2dGeXBMdUVGblp4elhpNFRGV2RuNHFZbTVkZnlvbWh5R05YSTlxbmh3MEduT3VfZml5eEV4NUFMN0k2LUFuS211cFU5UTBXNmJRaDJKalFnTzh0ZDZ4UURHUVV1Z011YlRnUDhJS1pucTZ5MGJULTVrbmJZcTc4MURQeA?oc=5",
+   "hint": "ผ้าขิดสลับหมี่หนองบัวลำภู (3) ผ้าขิดสลับหมี่หนองบัวลำภู (3) – THAILANDPLUS NEWS",
+   "nb": true
   },
   {
    "feedId": "nb-all",
@@ -1082,21 +1082,6 @@
    "published": "2026-12-19T10:47:36+00:00",
    "glink": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBTMS12dk1mRk95dHJ6QWtfcmRnN1VnSjRVOVZpZUw5NGZPUlNLemhtRG11X3Q0MTJfdFlWZlV1MC1uakE3VVRFWDB4WFdWUHl5MHJ0elplTHNPajVw?oc=5",
    "hint": "ประกาศกรมอุตุฯ เตือน แม่ฮ่องสอน-เชียงใหม่-เชียงราย พรุ่งนี้ 20 ธ.ค.69 หนาวแน่ กรมอุตุนิยมวิทยา ออกประกาศฉบับ 7 เตือนภาคเหนือ 3 จังหวัด พรุ่งนี้ 20 ธ.ค.69 อุณหภูมิลดลงยอดดอยอากาศเย็นถึงหนาว อุณหภูมิต่ำสุด 8-16 องศาเซลเซียส ประกาศกรมอุตุฯ เตือน แม่ฮ่องสอน-เชียงใหม่-เชียงราย พรุ่งนี้ 20 ธ.ค.69 หนาวแน่",
-   "nb": false
-  },
-  {
-   "feedId": "nb-all",
-   "category": "ข่าวหนองบัว",
-   "source": "Google News",
-   "publisher": "bangkokbiznews",
-   "title": "หนาวเน้นๆ 5 วันเต็ม กรมอุตุประกาศชื่อจังหวัด เย็นลง 6°C กทม. หนาวด้วย",
-   "link": "https://www.bangkokbiznews.com/news/news-update/1265435",
-   "summary": "ที่มา: bangkokbiznews",
-   "content": "",
-   "imageUrl": "",
-   "published": "2026-12-20T02:48:00+00:00",
-   "glink": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16ZVE3WGFCRlZoUGJnZmcwOVJNZlVDZjMwUWU1R2Z3c3pjVml3MVBOOWh1WWRYcU5FM2NVb1lCQVlxSi03ckZWTmdIcmV1WVpNR2N4bWNORjBwdzlDT3RYS1p2SG9QZw?oc=5",
-   "hint": "Just a moment...",
    "nb": false
   },
   {
