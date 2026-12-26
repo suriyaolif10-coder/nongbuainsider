@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T20:16:37.691769+00:00",
+ "updated": "2026-12-26T00:15:10.926619+00:00",
  "items": [
   {
    "feedId": "community-own",
@@ -464,24 +464,9 @@
    "summary": "ที่มา: เดลินิวส์",
    "content": "",
    "imageUrl": "",
-   "published": "2026-12-12T10:43:42+00:00",
+   "published": "2026-12-12T08:00:00+00:00",
    "glink": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5GTE9mR21LdnU2VEs1VDJkTEFzX3ViOFdjaHRZSFBmOEpxUzdKaGhuLTJ4M0xVSzZTWmIxYTBlYWRhYmZWZlBtVEFEMFM0U3M2SWNF?oc=5",
    "hint": "Just a moment...",
-   "nb": true
-  },
-  {
-   "feedId": "nb-sribunruang",
-   "category": "ศรีบุญเรือง",
-   "source": "Google News",
-   "publisher": "ข่าวสด",
-   "title": "ซุปตาร์บันเทิง - ‘เติ้ล มติมันท์’เดบิวต์ศิลปิน ส่ง‘แกล้งเข้าใจ’ฝันมีคอนเสิร์ต",
-   "link": "https://www.khaosod.co.th/entertainment/news_10496136",
-   "summary": "ที่มา: ข่าวสด",
-   "content": "",
-   "imageUrl": "https://www.khaosod.co.th/wpapp/uploads/2026/12/online-8-scaled.jpg",
-   "published": "2026-12-08T08:00:00+00:00",
-   "glink": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9xVHFQaFBfbGtnYmtaUzktZ3RaMzNvYzBOTE11MVRJRFNWVUNlcUsyQ2xnUVRvM1VvNktmbnNnS1JKbFhmWFBEa2gtbGhGZEJDN0gyZWp5ZVNfQm43YkJ4X0Z1Yw?oc=5",
-   "hint": "ซุปตาร์บันเทิง - ‘เติ้ล มติมันท์’เดบิวต์ศิลปิน ส่ง‘แกล้งเข้าใจ’ฝันมีคอนเสิร์ต แสดงศักยภาพด้านการร้องเพลงให้แฟนๆ เห็นมาอย่างต่อเนื่อง ทั้งเพลงประกอบซีรีส์และโชว์บนเวทีคอนเสิร์ต ล่าสุด ‘เติ้ล’ มติมันท์ ศรีบุญเรือง ซุปตาร์บันเทิง - ‘เติ้ล มติมันท์’เดบิวต์ศิลปิน ส่ง‘แกล้งเข้าใจ’ฝันมีคอนเสิร์ต",
    "nb": true
   },
   {
@@ -497,6 +482,21 @@
    "published": "2026-12-17T08:36:46+00:00",
    "glink": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9nTTB4bmpmUVdTcUU0blh1Q2Z4QVk2b3ZMRURZQ0Qzd1hhcmZlRHdDTlFFNllQc1dqbkI3SFV6RlBjT1FGUms0aERLRWU0NkU?oc=5",
    "hint": "Just a moment...",
+   "nb": false
+  },
+  {
+   "feedId": "nb-sribunruang",
+   "category": "ศรีบุญเรือง",
+   "source": "Google News",
+   "publisher": "ข่าวสด",
+   "title": "เศร้าบ้านถูกตัดไฟ จุดเทียนทิ้งไว้บนหิ้งพระ เช้ามาไฟไหม้วอด",
+   "link": "https://www.khaosod.co.th/around-thailand/news_10487713",
+   "summary": "ที่มา: ข่าวสด",
+   "content": "",
+   "imageUrl": "https://www.khaosod.co.th/wpapp/uploads/2026/11/burn-2.jpg",
+   "published": "2026-11-29T08:00:00+00:00",
+   "glink": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9NcTRHR0VSTWlnVVp6ZE9aRVhiZ1k4bVZQVVd1T0ZTZ2Zxcm9kNktNQmZtYm01dHpnelVLVFB0b19JdGVwcjR6Rzcwb0tqQkN4aFpEeEVsV0tNT29YNkZYTGloNWhPdw?oc=5",
+   "hint": "เศร้าบ้านถูกตัดไฟ จุดเทียนทิ้งไว้บนหิ้งพระ เช้ามาไฟไหม้วอด - ข่าวสด เศร้าบ้านถูกตัดไฟ จุดเทียนทิ้งไว้บนหิ้งพระ เช้ามาไฟไหม้... เศร้าบ้านถูกตัดไฟ จุดเทียนทิ้งไว้บนหิ้งพระ เช้ามาไฟไหม้วอด - ข่าวสด",
    "nb": false
   },
   {
@@ -527,21 +527,6 @@
    "published": "2026-12-03T06:10:00+00:00",
    "glink": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBqWHZLNi1mTG1WNmY3YW9CeU1hUkNjdG9faGNpc04yMldGUFQ3Yms2eGZXNktBQUNpenlVcHVhRjJwYU1BODVUdXM1MmNTUDVrNGRncFhhV0JPc01E?oc=5",
    "hint": "'ทรูมันนี่' เผยยอดใช้จ่ายแคมเปญ 'TrueMoney Fan Event TleFirstOne' ทะลุ 361 ล้านบาทในไม่ถึงเดือน วันนี้ (3 ธ.ค.69) ทรูมันนี่ (TrueMoney) ผู้ให้บริการทางการเงินดิจิทัลในเครือแอสเซนด์ มันนี่ เปิดเผยความสำเร็จของกิจกรรม TrueMoney Fan Event TleFirstOne ทรูมันนี่จ่ายง่าย แถมใกล้เธอ ซึ่งร่วมมือกับ เติ้ล-มติมันท์ ศรีบุญเรือง และ เฟิร์สวัน-วรรณกร เรืองรัตน์ ในฐานะ Friends of TrueMoney จัดขึ้นระหว่างวันที่ ",
-   "nb": true
-  },
-  {
-   "feedId": "nb-sribunruang",
-   "category": "ศรีบุญเรือง",
-   "source": "Google News",
-   "publisher": "LINE TODAY",
-   "title": "เปิดสาเหตุเบื้องต้น เจ้าของเล่าเอง ก่อนไฟไหม้บ้านวอดทั้งหลัง | มุมข่าว",
-   "link": "https://today.line.me/th/v3/article/qo3Wa9W",
-   "summary": "ที่มา: LINE TODAY",
-   "content": "",
-   "imageUrl": "https://today-obs.line-scdn.net/0hmPWNhXPxMn9qNy8TqxBNKFJhPg5ZUSh2SAZ5HRsxZEtDG3F6UlNhHEpnPFNPB3R8SgQtTE8wOx9BVHEoUw/w1200",
-   "published": "2026-11-29T08:00:00+00:00",
-   "glink": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1jTHJFZHBPbkRnZ3NXbF8yUzE5WTZ4S210TmF3M1VQSzlndU1lZURsYzhVeWYwekxnLXJTLXhtRWlURmR5WGQzRlpBRzZlRjc5dnFaRGtR?oc=5",
-   "hint": "เปิดสาเหตุเบื้องต้น เจ้าของเล่าเอง ก่อนไฟไหม้บ้านวอดทั้งหลัง | มุมข่าว | LINE TODAY วันที่ 29 พฤศจิกายน 2569 เกิดเหตุเพลิงไหม้บ้านพักภายในซอยศรีวรบุตร ถนนสำราญชายโขงใต้ ต.ศรีบุญเรือง อ.เมืองมุกดาหาร จ.มุกดาหาร โดยเมื่อเวลา 08... เปิดสาเหตุเบื้องต้น เจ้าของเล่าเอง ก่อนไฟไหม้บ้านวอดทั้งหลัง | มุมข่าว | LINE TODAY",
    "nb": true
   },
   {
@@ -924,6 +909,21 @@
    "category": "ข่าวหนองบัว",
    "source": "Google News",
    "publisher": "LINE TODAY",
+   "title": "โพสต์ทั้งหมด | หนองบัวลำภูเปิดตัวมาสคอต “วายุแร็ปเตอร์” ชูภาพลักษณ์เมืองผ้า น่าอยู่ น่าเที่ยว รับปีใหม่ 2570",
+   "link": "https://today.line.me/th/v3/posts/list/article/RB2YVEw",
+   "summary": "ที่มา: LINE TODAY",
+   "content": "",
+   "imageUrl": "https://today-obs.line-scdn.net/0hOc8r-GF-EEwFCw0FV5tvGz1dHD02bQpFJz8LIykCTn57J1UcO25DLyQJT2AgOlIaJW4MK3cMHit6MgNIPw/w1200",
+   "published": "2026-12-25T13:51:38+00:00",
+   "glink": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1NMU1yR3F4OFp0RHd0b1AyNnRNOFdyUEdzMUVFRHAzVnBzdlpLbzdZRXBPVTdYbS1IRXpER3p0bDFZZGVtRnE3LWdrUmN1eGFqRGJxbzVFaEdsRkxnbTQtMDRrcFA?oc=5",
+   "hint": "โพสต์ทั้งหมด | หนองบัวลำภูเปิดตัวมาสคอต “วายุแร็ปเตอร์” ชูภาพลักษณ์เมืองผ้า น่าอยู่ น่าเที่ยว รับปีใหม่ 2570 | LINE TODAY 0โพสต์ | ไปคุยกันต่อ | หนองบัวลำภูเปิดตัวมาสคอต “วายุแร็ปเตอร์” ชูภาพลักษณ์เมืองผ้า น่าอยู่ น่าเที่ยว รับปีใหม่ 2570 โพสต์ทั้งหมด | หนองบัวลำภูเปิดตัวมาสคอต “วายุแร็ปเตอร์” ชูภาพลักษณ์เมืองผ้า น่าอยู่ น่าเที่ยว รับปีใหม่ 2570 | LINE TODAY",
+   "nb": true
+  },
+  {
+   "feedId": "nb-line",
+   "category": "ข่าวหนองบัว",
+   "source": "Google News",
+   "publisher": "LINE TODAY",
    "title": "โพสต์ทั้งหมด | หนองบัวลำภูเอาจริง! ผนึก 26 เครือข่ายลุย 5 มาตรการเหล็ก สกัดเหล้า-บุหรี่ไฟฟ้า-อุบัติเหตุ หลังพบเยาวชน 15-19 ปี ดื่มพุ่ง 21.1%",
    "link": "https://today.line.me/th/v3/posts/list/article/Vx6mv75",
    "summary": "ที่มา: LINE TODAY",
@@ -1113,36 +1113,6 @@
    "glink": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBORHpxb2hxWnVTQjNpdnFlVG1GTlFhQnZtTGlLdHI1Q3hvV2haMlc2Z2JVTENRNEtTdHE2T2k4bGxnODdTd09GWXpjeVdVdlJMT0s3aVVB?oc=5",
    "hint": "วันนี้ทั้งฝนทั้งหนาว! พยากรณ์อากาศวันนี้ 19 ธันวาคม 2569 ตอนบนเย็นลงมีลมแรง อีสานลด 2-4 องศาเซลเซียส ใต้ฝนฟ้าคะนอง | สยามนิวส์ | LINE TODAY กรมอุตุนิยมวิทยาออกพยากรณ์อากาศประจำวัน ฉบับวันที่ 19 ธันวาคม 2569 เวลา 17:00 น. สำหรับช่วงเวลา 18:00 น. วันนี้ ถึง 18:00 น. วันพรุ่งนี้ ระบุว่า... วันนี้ทั้งฝนทั้งหนาว! พยากรณ์อากาศวันนี้ 19 ธันวาคม 2569 ตอนบนเย็นลงมีลมแรง อีสานลด 2-4 องศาเซลเซียส ใต้ฝนฟ้าคะน",
    "nb": false
-  },
-  {
-   "feedId": "nb-line",
-   "category": "ข่าวหนองบัว",
-   "source": "Google News",
-   "publisher": "LINE TODAY",
-   "title": "หนาวกระแทกซ้ำ ! เปิด 32 จังหวัดรับมืออากาศหนาว",
-   "link": "https://today.line.me/th/v3/article/mWvE7qn?referral=linetodaytopten",
-   "summary": "ที่มา: LINE TODAY",
-   "content": "",
-   "imageUrl": "https://today-obs.line-scdn.net/0hV7L4PcvACRhxTRRXgCR2T0kbBWlCKxMRUyxHflQeBC0JYUtIGihae1wdBTQPL0hOUSoUfFFLXi0OdBpGGA/w1200",
-   "published": "2026-12-21T12:23:01+00:00",
-   "glink": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1SN3U0VnVQOXo5b2liNTMyY0hFTnB6d0UxSGVGdHBaLVE5aF92TzM5ZmYyWFF5QUJfRG9HLWJ0U3lvdGpIbXY1RUdQSVJ2V0dTeWdqMXR4VGhUT1dOYkhyVGlRNFlYdnprRWVRcHppT0xMV1d3a013?oc=5",
-   "hint": "หนาวกระแทกซ้ำ ! เปิด 32 จังหวัดรับมืออากาศหนาว | สยามนิวส์ | LINE TODAY วันที่ 21 ธันวาคม 2569 ประกาศกรมอุตุนิยมวิทยา เรื่อง อากาศหนาวเย็นบริเวณประเทศไทยตอนบน และคลื่นลมแรงบริเวณอ่าวไทย (มีผลกระทบจนถึงวันที่ 24 ธัน... หนาวกระแทกซ้ำ ! เปิด 32 จังหวัดรับมืออากาศหนาว | สยามนิวส์ | LINE TODAY",
-   "nb": false
-  },
-  {
-   "feedId": "nb-all",
-   "category": "ข่าวหนองบัว",
-   "source": "Google News",
-   "publisher": "สำนัก สารนิเทศ",
-   "title": "นพ.สสจ.หนองบัวลำภู ร่วมกิจกรรมวันรวมน้ำใจให้กาชาด ประจำปี พ.ศ.2570 จ.หนองบัวลำภู",
-   "link": "https://pr.moph.go.th/online/index/news/352734",
-   "summary": "ที่มา: สำนัก สารนิเทศ",
-   "content": "",
-   "imageUrl": "",
-   "published": "2026-12-25T09:45:54+00:00",
-   "glink": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GUXY2WFZ5OHpody1jbmI5Q2NIWlQtd05WZG9RMmlJb2xyZ1Y1RHdZMjExaE15cTNnVVhuTXZSSHNpWWpWOWNKQU1VWVQtcGZDZnNIeWo2Ulp6dw?oc=5",
-   "hint": "Attention Required! | Cloudflare",
-   "nb": true
   },
   {
    "feedId": "nb-all",
@@ -1374,14 +1344,14 @@
    "category": "ข่าวหนองบัว",
    "source": "Google News",
    "publisher": "thailandplus",
-   "title": "ผ้าขิดสลับหมี่หนองบัวลำภู (3)",
-   "link": "https://www.thailandplus.tv/archives/1077908/%E0%B8%9C%E0%B9%89%E0%B8%B2%E0%B8%82%E0%B8%B4%E0%B8%94%E0%B8%AA%E0%B8%A5%E0%B8%B1%E0%B8%9A%E0%B8%AB%E0%B8%A1%E0%B8%B5%E0%B9%88%E0%B8%AB%E0%B8%99%E0%B8%AD%E0%B8%87%E0%B8%9A%E0%B8%B1%E0%B8%A7-13",
+   "title": "สรพ. จับมือ อบจ.หนองบัวลำภู (7)",
+   "link": "https://www.thailandplus.tv/archives/1079860/%E0%B8%AA%E0%B8%A3%E0%B8%9E-%E0%B8%88%E0%B8%B1%E0%B8%9A%E0%B8%A1%E0%B8%B7%E0%B8%AD-%E0%B8%AD%E0%B8%9A%E0%B8%88-%E0%B8%AB%E0%B8%99%E0%B8%AD%E0%B8%87%E0%B8%9A%E0%B8%B1%E0%B8%A7%E0%B8%A5%E0%B8%B3-6",
    "summary": "ที่มา: thailandplus",
    "content": "",
-   "imageUrl": "https://www.thailandplus.tv/wp-content/uploads/2026/12/ผ้าขิดสลับหมี่หนองบัวลำภู-3.jpg",
-   "published": "2026-12-19T09:41:08+00:00",
-   "glink": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxPYzU5TDhwSDFPWi1TbzItZHNiN3FJZ1RUVUV6Y0ZNQlgxeDBXRWdGd0VqcEVZX1NDM3EwVnpBeF9LaTBpVVItdU5JTTFUZ1J6TmxIbDdVYUFVcnVfdUktcnhjdXFWVUxYeFljcGJZU2Q1SEF1UTVzTGt3VVlvRkhmRXRoRDRiUkVqVERsT3NIZXY1TVNTemF0VFdFMEQwR2pCN1h0cEoycmp2dkF4cFM1OERDZmZ2UDV5ZVdfbjQ5WTAxTVF0WnNvLUFHTXpwdE5VZGFUWlp1Yi03MVJlU2dGeXBMdUVGblp4elhpNFRGV2RuNHFZbTVkZnlvbWh5R05YSTlxbmh3MEduT3VfZml5eEV4NUFMN0k2LUFuS211cFU5UTBXNmJRaDJKalFnTzh0ZDZ4UURHUVV1Z011YlRnUDhJS1pucTZ5MGJULTVrbmJZcTc4MURQeA?oc=5",
-   "hint": "ผ้าขิดสลับหมี่หนองบัวลำภู (3) ผ้าขิดสลับหมี่หนองบัวลำภู (3) – THAILANDPLUS NEWS",
+   "imageUrl": "https://www.thailandplus.tv/wp-content/uploads/2026/12/สรพ.-จับมือ-อบจ.หนองบัวลำภู-7.jpg",
+   "published": "2026-12-25T14:25:22+00:00",
+   "glink": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxQaXFkSUpDZkNEWlo2eXBGRlhiNTAwTHBXMzBJMWY5YTNWdFpFdTBIelIyZTBUSGtTdnFrYUpYa1RCdEw2VVg1RTdmNHZDZXpyUEhHRGdOZjdFU0dpQndaM2VfbDVMRVpfY0xUZ2ZaTjRrWVhYbmNZYW4zMEItMzlybDVqRU5RdnNzeFJEMS1KUVYyRzM2TERmZjFmbzFOcTIyd0FkT0pMU2VoTXdnQVFsblhlZXZnRHRrdl9NS0hrSHVEMFVCc2RRV3RlV2gtbFA2bXB6eWdEZ2M2VXE4bjF0LVI0YTFkb2tkeG5pejJBaXB3eGJ1N3NUWnVzbmc2Q2tBc2lONzQ5Q19JeE14WFZfQmNjZGV6ODVIWVUxTmItcEtCREJPMzhPazJyUHUwWmpwd04zTXBiMHNLOXFxOHprMGwxQTRtYUtuT0V0QXVMY0lmMWEwQVRvR2l2dw?oc=5",
+   "hint": "สรพ. จับมือ อบจ.หนองบัวลำภู (7) สรพ. จับมือ อบจ.หนองบัวลำภู (7) – THAILANDPLUS NEWS",
    "nb": true
   },
   {
@@ -1412,6 +1382,21 @@
    "published": "2026-12-25T02:11:52+00:00",
    "glink": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4xeWVKZkxMVi1rOEpMMXRQRnFUdHBPeXNTejM1enpTaktQakl4cTdaY3J5NkN4MFFZWEd2VlR6SDRaYW8xbnlfZFdfZjJ5c28?oc=5",
    "hint": "Just a moment...",
+   "nb": false
+  },
+  {
+   "feedId": "nb-all",
+   "category": "ข่าวหนองบัว",
+   "source": "Google News",
+   "publisher": "thansettakij",
+   "title": "กรมอุตุฯ เปิดชื่อ 5 จว.พรุ่งนี้ 24 ธ.ค.69 เข้าเกณฑ์อากาศหนาวเย็น",
+   "link": "https://www.thansettakij.com/general-news/676481",
+   "summary": "ที่มา: thansettakij",
+   "content": "",
+   "imageUrl": "https://medias.thansettakij.com/uploads/images/md/2026/12/AFUPMhNsHd1PuY99Ht3H.webp",
+   "published": "2026-12-23T10:20:00+00:00",
+   "glink": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1QckYwbUdtYk9wbElWcWJvZ2wwdFBfU2lvQXRFdm0zNGZyMTA5dkFLN2FvajRtdG5WWFZTZHhkTDFuSkNXWkJFVzRSazJrTUZfUVRpT1o3N05FNlQ1?oc=5",
+   "hint": "กรมอุตุฯ เปิดชื่อ 5 จว.พรุ่งนี้ 24 ธ.ค.69 เข้าเกณฑ์อากาศหนาวเย็น กรมอุตุนิยมวิทยา ประกาศฉบับ 15 เตือน 5 จังหวัดเหนือ อีสาน พรุ่งนี้ 24 ธ.ค.69 อากาศหนาวเย็น ส่วนภาคใต้ คลื่นลมแรง ปชช.ริมชายฝั่งระวังอันตรายจากคลื่นที่ซัดเข้าฝั่ง กรมอุตุฯ เปิดชื่อ 5 จว.พรุ่งนี้ 24 ธ.ค.69 เข้าเกณฑ์อากาศหนาวเย็น",
    "nb": false
   }
  ]
