@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T14:52:25.160886+00:00",
+ "updated": "2026-12-27T19:16:51.148735+00:00",
  "items": [
   {
    "feedId": "community-own",
@@ -638,6 +638,21 @@
    "feedId": "nb-nawang",
    "category": "นาวัง",
    "source": "Google News",
+   "publisher": "สำนัก สารนิเทศ",
+   "title": "โรงพยาบาลสุโขทัย จัดกิจกรรม Happy Monthly Birth ประจำเดือน ธันวาคม 2569",
+   "link": "https://pr.moph.go.th/online/index/news/352782",
+   "summary": "ที่มา: สำนัก สารนิเทศ",
+   "content": "",
+   "imageUrl": "",
+   "published": "2026-12-27T03:32:31+00:00",
+   "glink": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE01ZXl5VV9jcG1JT0s0RTFFMkhrQk1wamt3bEp2bWY2YTlHaTBlOUl4ajdtQ2VMTEdFRVJ0ZHpHQm9ENnpTaGNsUnhoWi14NU5ndTBGQ0Y1VVdjdw?oc=5",
+   "hint": "Attention Required! | Cloudflare",
+   "nb": false
+  },
+  {
+   "feedId": "nb-nawang",
+   "category": "นาวัง",
+   "source": "Google News",
    "publisher": "สยามนิวส์",
    "title": "เปิดรายชื่อ 8 จังหวัด กรมที่ดิน เดินสำรวจ ออกโฉนดที่ดิน ปี 2570",
    "link": "https://www.siamnews.com/news/economy/60144",
@@ -773,21 +788,6 @@
    "feedId": "nb-farm",
    "category": "เกษตร",
    "source": "Google News",
-   "publisher": "Facebook",
-   "title": "📢 ประกาศกรมอุตุนิยมวิทยา ฉ. 3 | 25 ธันวาคม 2569 เวลา 05.00 น. อากาศหนาวเย็นบริเวณประเทศไทยตอนบน และคลื่นลมแรงบริเวณอ่าวไทย (มีผลกระทบวันที่ 26–29 ธันวาคม 2569) 26–29 ธ.ค. มวลอากาศเย็นกำลังแรงระลอกใหม่จากจีนคาดว่าจะแผ่ลงมา ทำให้อากาศเย็นลงพร้อมมีลมแรง 🥶 อีสาน อุณหภูมิคาดว่าจะลดลง 4–8°C ❄️ เหนือ–กลาง–ตะวันออก รวม กทม.–ปริมณฑล ลดลง 3–6°C 🏔️ ยอดดอย–ยอดภู หนาวถึงหนาวจัด ต่ำสุด 2–14°C มีน้ำค้างแข็งบางแห่ง 📍 จังหวัดที่คาดว่าจะเข้าเกณฑ์อากาศหนาว (8.0–15.9°C) 🗓️ 26 ธ.ค. 69 ❄️ ภาคเหนือ: แม่ฮ่องสอน เชียงใหม่ เชียงราย ลำพูน ลำปาง พะเยา น่าน แพร่ อุตรดิตถ์ ตาก และเพชรบูรณ์ ❄️ ภาคอีสาน: เลย หนองบัวลำภู อุดรธานี หนองคาย มุกดาหาร ยโสธร ชัยภูมิ และอำนาจเจริญ 🗓️ 27 ธ.ค. 69 ❄️ ภาคเหนือ: แม่ฮ่องสอน เชียงใหม่ เชียงราย ลำพูน ลำปาง พะเยา น่าน แพร่ อุตรดิตถ์ สุโขทัย ตาก กำแพงเพชร พิษณุโลก และเพชรบูรณ์ ❄️ ภาคอีสาน: เลย หนองบัวลำภู อุดรธานี หนองคาย บึงกาฬ สกลนคร นครพนม มุกดาหาร ยโสธร กาฬสินธุ์ ขอนแก่น ชัยภูมิ นครราชสีมา มหาสารคาม ร้อยเอ็ด อำนาจเจริญ และอุบลราชธานี ❄️ ภาคกลาง: อุทัยธานี และสระบุรี ❄️ ภาคตะวัน",
-   "link": "https://www.facebook.com/tmd.go.th/posts/%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%81%E0%B8%B2%E0%B8%A8%E0%B8%81%E0%B8%A3%E0%B8%A1%E0%B8%AD%E0%B8%B8%E0%B8%95%E0%B8%B8%E0%B8%99%E0%B8%B4%E0%B8%A2%E0%B8%A1%E0%B8%A7%E0%B8%B4%E0%B8%97%E0%B8%A2%E0%B8%B2-%E0%B8%89-3-25-%E0%B8%98%E0%B8%B1%E0%B8%99%E0%B8%A7%E0%B8%B2%E0%B8%84%E0%B8%A1-2569-%E0%B9%80%E0%B8%A7%E0%B8%A5%E0%B8%B2-0500-%E0%B8%99-%E0%B8%AD%E0%B8%B2%E0%B8%81%E0%B8%B2%E0%B8%A8%E0%B8%AB%E0%B8%99%E0%B8%B2%E0%B8%A7%E0%B9%80%E0%B8%A2%E0%B9%87%E0%B8%99%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B9%80%E0%B8%A7%E0%B8%93%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%97%E0%B8%A8/1659327096239419/",
-   "summary": "ที่มา: Facebook",
-   "content": "",
-   "imageUrl": "",
-   "published": "2026-12-24T23:30:48+00:00",
-   "glink": "https://news.google.com/rss/articles/CBMi1gZBVV95cUxPNndiS1dqSkc4aWdBa2I2Zl9VWHNJMklZSGF1ZUctODI2d1NaSE1BSEo4VzVIMTBNXzVGTVo1dUNmSWhhZjJEY0poYnlibEJtQkY2X3V5OGdybGp1MnhYNVc2dkh1Z3JaWUlXT21Ec1JEbjJHM1BUYW84MVEtWEdsekxvOWw3eTkxeHdQWHdsbW5sZVFwSTNQemdIWHY1cDFvNW5HbS11elR4ZUJTME5fRFV3aUtqVGtxVDllSm5abHQyU3pFVndVam1KQmUyekdIRnhRdDhOSVFSbVQzMW5IQUdEUG44cnlRTlpFMjhhOVMxSk1UU0w2Y2FKUXR0U3hFMzhVeGxudmVncU9KTHZzR2U1S244eFJ6dUY0cmhYQjl6aTd1V2NGbEZqVldUMWlNT0ZTeXIzcTNYenVxRm85NmZRZVRVdGp3WURNMUl6b0V1d1dRNDlCOWJuZVVzaDk2aXU0MWIya0pZcjJFOUpYV2JyUnhPN3Y5Qy1UOXl4Y1BKaERLUzVxTnV4SlhYbkRlUk1WRVFpMUVnX3I3WHlDMlJ6T1VMWUF1TVI3dHhtd3JyQ3V0aWNIS05YRlBGNC1haHRsbjdEcDZDZU1GSTNqcUFraHRIMlhRMUV2b0wwbzQ5cGdrbmFTX0YwOWZ5S0txa1RvZzRSeDV1MENXaWdMS2ZWeXZzbklDanJjeGJ4T2E4YmQxZWUyLUNPMnFwRk5nOGIzdktCM0dFcG9QOG5QMnRBUjRjQ0dUUERxUW82V0V3U29YcUNOOHlYS3JkYWlvc0FZNm9uSklkTjlMeHFrcjlEbHRxQk1PWGNlNHVaN1RvY0ZfMkxCdFlvTzBLcENPcmZ3QVJNX29CVThlcTRJM1o4Y1haUURSTTJpbUYwUU9zMXJ4dFNRVjZGaFo2TWJPQTYwZDBlVDYyQWZ1Y2NMZlA4TmI1Y1UxU3VlS01WNVJOQkVPdEJFeHhudmFNZV84djBBbUdaa0o5bmF4U2JZWU9fbElnWEtTUDBseDdFLWtNUjBmcGJyRkg5V1lGOHpzOFpwX1BiS3BObm81TFUzWEpNeGwySUZpMDlVQ2o5cXdiZ2VNS1MyalJUSEVQdW5sTDBtZG1CcUhsNG9XZFdUekJ4eFJhdw?oc=5",
-   "hint": "Error Facebook",
-   "nb": true
-  },
-  {
-   "feedId": "nb-farm",
-   "category": "เกษตร",
-   "source": "Google News",
    "publisher": "tcijthai",
    "title": "เปลี่ยนเศษวัสดุเกษตรเป็นอาหารสัตว์ ลดต้นทุนเกษตรกรอีสาน แพะ-แกะโตเร็วขึ้น ลดเวลาเลี้ยงเหลือ 3–4 เดือน",
    "link": "https://www.tcijthai.com/news/2026/12/current/15467",
@@ -798,6 +798,21 @@
    "glink": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5wY0lxXzdxSjFhTW5BbTFVakk3N3p3MS1IQXFZbmNfYjBjRC1PdDkyMnNQcTRPT0RTV01FX0U4N0Z4dDZ2eGVRZ0dNUElReXpMemFETkpDSDNSQVdQbUswNA?oc=5",
    "hint": "เปลี่ยนเศษวัสดุเกษตรเป็นอาหารสัตว์ ลดต้นทุนเกษตรกรอีสาน แพะ-แกะโตเร็วขึ้น ลดเวลาเลี้ยงเหลือ 3–4 เดือน ทีมนักวิจัยมหาวิทยาลัยราชภัฏอุดรธานีพัฒนาเทคโนโลยีผลิตอาหารสัตว์เคี้ยวเอื้องจากวัสดุเหลือทิ้งทางการเ เปลี่ยนเศษวัสดุเกษตรเป็นอาหารสัตว์ ลดต้นทุนเกษตรกรอีสาน แพะ-แกะโตเร็วขึ้น ลดเวลาเลี้ยงเหลือ 3–4 เดือน - ศูนย์ข้อมูล&ข่าวสืบสวนเพื่อสิทธิพลเมือง (TCIJ)",
    "nb": false
+  },
+  {
+   "feedId": "nb-farm",
+   "category": "เกษตร",
+   "source": "Google News",
+   "publisher": "Facebook",
+   "title": "📢 ประกาศกรมอุตุนิยมวิทยา ฉ. 3 | 25 ธันวาคม 2569 เวลา 05.00 น. อากาศหนาวเย็นบริเวณประเทศไทยตอนบน และคลื่นลมแรงบริเวณอ่าวไทย (มีผลกระทบวันที่ 26–29 ธันวาคม 2569) 26–29 ธ.ค. มวลอากาศเย็นกำลังแรงระลอกใหม่จากจีนคาดว่าจะแผ่ลงมา ทำให้อากาศเย็นลงพร้อมมีลมแรง 🥶 อีสาน อุณหภูมิคาดว่าจะลดลง 4–8°C ❄️ เหนือ–กลาง–ตะวันออก รวม กทม.–ปริมณฑล ลดลง 3–6°C 🏔️ ยอดดอย–ยอดภู หนาวถึงหนาวจัด ต่ำสุด 2–14°C มีน้ำค้างแข็งบางแห่ง 📍 จังหวัดที่คาดว่าจะเข้าเกณฑ์อากาศหนาว (8.0–15.9°C) 🗓️ 26 ธ.ค. 69 ❄️ ภาคเหนือ: แม่ฮ่องสอน เชียงใหม่ เชียงราย ลำพูน ลำปาง พะเยา น่าน แพร่ อุตรดิตถ์ ตาก และเพชรบูรณ์ ❄️ ภาคอีสาน: เลย หนองบัวลำภู อุดรธานี หนองคาย มุกดาหาร ยโสธร ชัยภูมิ และอำนาจเจริญ 🗓️ 27 ธ.ค. 69 ❄️ ภาคเหนือ: แม่ฮ่องสอน เชียงใหม่ เชียงราย ลำพูน ลำปาง พะเยา น่าน แพร่ อุตรดิตถ์ สุโขทัย ตาก กำแพงเพชร พิษณุโลก และเพชรบูรณ์ ❄️ ภาคอีสาน: เลย หนองบัวลำภู อุดรธานี หนองคาย บึงกาฬ สกลนคร นครพนม มุกดาหาร ยโสธร กาฬสินธุ์ ขอนแก่น ชัยภูมิ นครราชสีมา มหาสารคาม ร้อยเอ็ด อำนาจเจริญ และอุบลราชธานี ❄️ ภาคกลาง: อุทัยธานี และสระบุรี ❄️ ภาคตะวัน",
+   "link": "https://www.facebook.com/tmd.go.th/posts/%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%81%E0%B8%B2%E0%B8%A8%E0%B8%81%E0%B8%A3%E0%B8%A1%E0%B8%AD%E0%B8%B8%E0%B8%95%E0%B8%B8%E0%B8%99%E0%B8%B4%E0%B8%A2%E0%B8%A1%E0%B8%A7%E0%B8%B4%E0%B8%97%E0%B8%A2%E0%B8%B2-%E0%B8%89-3-25-%E0%B8%98%E0%B8%B1%E0%B8%99%E0%B8%A7%E0%B8%B2%E0%B8%84%E0%B8%A1-2569-%E0%B9%80%E0%B8%A7%E0%B8%A5%E0%B8%B2-0500-%E0%B8%99-%E0%B8%AD%E0%B8%B2%E0%B8%81%E0%B8%B2%E0%B8%A8%E0%B8%AB%E0%B8%99%E0%B8%B2%E0%B8%A7%E0%B9%80%E0%B8%A2%E0%B9%87%E0%B8%99%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B9%80%E0%B8%A7%E0%B8%93%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%97%E0%B8%A8/1659327096239419/",
+   "summary": "ที่มา: Facebook",
+   "content": "",
+   "imageUrl": "",
+   "published": "2026-12-24T23:30:48+00:00",
+   "glink": "https://news.google.com/rss/articles/CBMi1gZBVV95cUxPNndiS1dqSkc4aWdBa2I2Zl9VWHNJMklZSGF1ZUctODI2d1NaSE1BSEo4VzVIMTBNXzVGTVo1dUNmSWhhZjJEY0poYnlibEJtQkY2X3V5OGdybGp1MnhYNVc2dkh1Z3JaWUlXT21Ec1JEbjJHM1BUYW84MVEtWEdsekxvOWw3eTkxeHdQWHdsbW5sZVFwSTNQemdIWHY1cDFvNW5HbS11elR4ZUJTME5fRFV3aUtqVGtxVDllSm5abHQyU3pFVndVam1KQmUyekdIRnhRdDhOSVFSbVQzMW5IQUdEUG44cnlRTlpFMjhhOVMxSk1UU0w2Y2FKUXR0U3hFMzhVeGxudmVncU9KTHZzR2U1S244eFJ6dUY0cmhYQjl6aTd1V2NGbEZqVldUMWlNT0ZTeXIzcTNYenVxRm85NmZRZVRVdGp3WURNMUl6b0V1d1dRNDlCOWJuZVVzaDk2aXU0MWIya0pZcjJFOUpYV2JyUnhPN3Y5Qy1UOXl4Y1BKaERLUzVxTnV4SlhYbkRlUk1WRVFpMUVnX3I3WHlDMlJ6T1VMWUF1TVI3dHhtd3JyQ3V0aWNIS05YRlBGNC1haHRsbjdEcDZDZU1GSTNqcUFraHRIMlhRMUV2b0wwbzQ5cGdrbmFTX0YwOWZ5S0txa1RvZzRSeDV1MENXaWdMS2ZWeXZzbklDanJjeGJ4T2E4YmQxZWUyLUNPMnFwRk5nOGIzdktCM0dFcG9QOG5QMnRBUjRjQ0dUUERxUW82V0V3U29YcUNOOHlYS3JkYWlvc0FZNm9uSklkTjlMeHFrcjlEbHRxQk1PWGNlNHVaN1RvY0ZfMkxCdFlvTzBLcENPcmZ3QVJNX29CVThlcTRJM1o4Y1haUURSTTJpbUYwUU9zMXJ4dFNRVjZGaFo2TWJPQTYwZDBlVDYyQWZ1Y2NMZlA4TmI1Y1UxU3VlS01WNVJOQkVPdEJFeHhudmFNZV84djBBbUdaa0o5bmF4U2JZWU9fbElnWEtTUDBseDdFLWtNUjBmcGJyRkg5V1lGOHpzOFpwX1BiS3BObm81TFUzWEpNeGwySUZpMDlVQ2o5cXdiZ2VNS1MyalJUSEVQdW5sTDBtZG1CcUhsNG9XZFdUekJ4eFJhdw?oc=5",
+   "hint": "Error Facebook",
+   "nb": true
   },
   {
    "feedId": "nb-farm",
@@ -939,6 +954,21 @@
    "category": "ข่าวหนองบัว",
    "source": "Google News",
    "publisher": "LINE TODAY",
+   "title": "\"อนุทิน\" เผยข่าวดี ผู้บาดเจ็บ 3 ราย จากเหตุสลดหนองบัวลำภู กลับบ้านได้แล้ว",
+   "link": "https://today.line.me/th/v3/posts/list/article/2DeVa9a",
+   "summary": "ที่มา: LINE TODAY",
+   "content": "",
+   "imageUrl": "https://today-obs.line-scdn.net/0hRrsYB9sUDV1OIBh6nMJyCnZ2ASx9RhdUbEMQaWtwVj1gDEtZIERePj53AHFrGE0PbkNKM2shAW9jF0gDcg/w1200",
+   "published": "2026-12-20T21:11:32+00:00",
+   "glink": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5VbzdienlnV3JYeDhvMENVeGVfTnE3Ty1tbnlrWG5VM0JldHRta2o1UDhybHlwelI2T0wxM2w2RGgxeG40SFgweEYzeVhJTVJnTktEM0I3QzNHemJWUDd0dGRGRGY?oc=5",
+   "hint": "โพสต์ทั้งหมด | \"อนุทิน\" เผยข่าวดี ผู้บาดเจ็บ 3 ราย จากเหตุสลดหนองบัวลำภู กลับบ้านได้แล้ว | LINE TODAY 0โพสต์ | ไปคุยกันต่อ | &quot;อนุทิน&quot; เผยข่าวดี ผู้บาดเจ็บ 3 ราย จากเหตุสลดหนองบัวลำภู กลับบ้านได้แล้ว โพสต์ทั้งหมด | \"อนุทิน\" เผยข่าวดี ผู้บาดเจ็บ 3 ราย จากเหตุสลดหนองบัวลำภู กลับบ้านได้แล้ว | LINE TODAY",
+   "nb": true
+  },
+  {
+   "feedId": "nb-line",
+   "category": "ข่าวหนองบัว",
+   "source": "Google News",
+   "publisher": "LINE TODAY",
    "title": "กรมอุตุฯ ประกาศฉบับที่ 5 เตือน อุณหภูมิลดฮวบ 8 องศา หนาวสะท้าน | Khaosod",
    "link": "https://today.line.me/th/v3/article/x26MRaG",
    "summary": "ที่มา: LINE TODAY",
@@ -992,21 +1022,6 @@
    "published": "2026-12-26T10:43:05+00:00",
    "glink": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9CNHB2dG1aVnhjdy1XMWlYdlhGOVRIQmJMOXNjUEFOb0kzSlFTNmlZcE1SYTB5RElvelB0RXFpUmsxc3ZDdjdhUVRLSktDSnl1WGVIUnpn?oc=5",
    "hint": "🎅 ซานต้าแจกของขวัญ แต่มิจฉาชีพอาจแจกคำชวนลงทุน! | สำนักงาน ก.ล.ต. | LINE TODAY 🎄 คริสต์มาสนี้ อย่าเพิ่งเชื่อคำชวนลงทุนที่ดูดีเกินจริง ไม่ว่าจะเป็นผลตอบแทนสูง กำไรเร็ว หรือรับประกันว่าไม่มีความเสี่ยง เพราะอาจเป็นกลลวงของมิจฉาชีพ 🔎 &... 🎅 ซานต้าแจกของขวัญ แต่มิจฉาชีพอาจแจกคำชวนลงทุน! | สำนักงาน ก.ล.ต. | LINE TODAY",
-   "nb": false
-  },
-  {
-   "feedId": "nb-line",
-   "category": "ข่าวหนองบัว",
-   "source": "Google News",
-   "publisher": "LINE TODAY",
-   "title": "ประกาศเเล้ว! เปิดรายชื่อ 15 จังหวัด กรมที่ดิน เดินสำรวจ ออกโฉนดที่ดิน ปี 2570 | สยามนิวส์",
-   "link": "https://today.line.me/th/v3/article/oqGWPz5",
-   "summary": "ที่มา: LINE TODAY",
-   "content": "",
-   "imageUrl": "https://today-obs.line-scdn.net/0hUZ0RbTHICnUNKxcimxx1IjV9BgQ-TRB8L0VNQC9_VBYnB0UiMhhZFiF8UllzSBgmLU5DR3p4U0ZwTEwmMg/w1200",
-   "published": "2026-12-27T05:01:12+00:00",
-   "glink": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByRmZVRmVvNjVxNkVDeVZ1M1NuVUlhOGdDUmd0d2RiNGFYTWJYNDJLX1J6bGRvbDd2d3BLR2Ywc3g1Vzl5VEhlY1NYT1lWQkhsRmxLejl3?oc=5",
-   "hint": "ประกาศเเล้ว! เปิดรายชื่อ 15 จังหวัด กรมที่ดิน เดินสำรวจ ออกโฉนดที่ดิน ปี 2570 | สยามนิวส์ | LINE TODAY เมื่อวันที่ 27 ธันวาคม 2569 มีรายงานว่าศูนย์อำนวยการเดินสำรวจออกโฉนดที่ดิน เดินหน้าลงพื้นที่ให้บริการประชาชนในพื้นที่ 7 จังหวัด ภาคเหนือ และในพื้นที่ 8 จั... ประกาศเเล้ว! เปิดรายชื่อ 15 จังหวัด กรมที่ดิน เดินสำรวจ ออกโฉนดที่ดิน ปี 2570 | สยามนิวส์ | LINE TODAY",
    "nb": false
   },
   {
@@ -1307,36 +1322,6 @@
    "published": "2026-12-25T02:11:52+00:00",
    "glink": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4xeWVKZkxMVi1rOEpMMXRQRnFUdHBPeXNTejM1enpTaktQakl4cTdaY3J5NkN4MFFZWEd2VlR6SDRaYW8xbnlfZFdfZjJ5c28?oc=5",
    "hint": "Just a moment...",
-   "nb": false
-  },
-  {
-   "feedId": "nb-all",
-   "category": "ข่าวหนองบัว",
-   "source": "Google News",
-   "publisher": "thansettakij",
-   "title": "กรมอุตุฯ เปิดชื่อ 5 จว.พรุ่งนี้ 24 ธ.ค.69 เข้าเกณฑ์อากาศหนาวเย็น",
-   "link": "https://www.thansettakij.com/general-news/676481",
-   "summary": "ที่มา: thansettakij",
-   "content": "",
-   "imageUrl": "https://medias.thansettakij.com/uploads/images/md/2026/12/AFUPMhNsHd1PuY99Ht3H.webp",
-   "published": "2026-12-23T10:20:00+00:00",
-   "glink": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1QckYwbUdtYk9wbElWcWJvZ2wwdFBfU2lvQXRFdm0zNGZyMTA5dkFLN2FvajRtdG5WWFZTZHhkTDFuSkNXWkJFVzRSazJrTUZfUVRpT1o3N05FNlQ1?oc=5",
-   "hint": "กรมอุตุฯ เปิดชื่อ 5 จว.พรุ่งนี้ 24 ธ.ค.69 เข้าเกณฑ์อากาศหนาวเย็น กรมอุตุนิยมวิทยา ประกาศฉบับ 15 เตือน 5 จังหวัดเหนือ อีสาน พรุ่งนี้ 24 ธ.ค.69 อากาศหนาวเย็น ส่วนภาคใต้ คลื่นลมแรง ปชช.ริมชายฝั่งระวังอันตรายจากคลื่นที่ซัดเข้าฝั่ง กรมอุตุฯ เปิดชื่อ 5 จว.พรุ่งนี้ 24 ธ.ค.69 เข้าเกณฑ์อากาศหนาวเย็น",
-   "nb": false
-  },
-  {
-   "feedId": "nb-all",
-   "category": "ข่าวหนองบัว",
-   "source": "Google News",
-   "publisher": "thansettakij",
-   "title": "เปิดรายชื่อจว.อากาศหนาวเย็น 26-29 ธ.ค.69 อุณหภูมิต่ำสุด 8-15 องศา",
-   "link": "https://www.thansettakij.com/general-news/676570",
-   "summary": "ที่มา: thansettakij",
-   "content": "",
-   "imageUrl": "https://medias.thansettakij.com/uploads/images/md/2026/12/6WGvv2bt18khMq6u29SW.webp",
-   "published": "2026-12-25T03:34:00+00:00",
-   "glink": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA3VkJkS2FXQi1BdXFRMWpXWkRQd0hSUFpTMGtjaFozd0twVDJPWnFTOHdxWGJTYWZ3Nm9MRUNwZWIyNUgtSU9oMy04V05zVEoyS3VCSzlyVVJqdmRw?oc=5",
-   "hint": "เปิดรายชื่อจว.อากาศหนาวเย็น 26-29 ธ.ค.69 อุณหภูมิต่ำสุด 8-15 องศา กรมอุตุนิยมวิทยา เปิดรายชื่อพื้นที่อากาศหนาวเย็น วันที่ 26-29 ธันวาคม 2569 อุณหภูมิต่ำสุด 8-15 องศาเซลเซียส เปิดรายชื่อจว.อากาศหนาวเย็น 26-29 ธ.ค.69 อุณหภูมิต่ำสุด 8-15 องศา",
    "nb": false
   }
  ]
