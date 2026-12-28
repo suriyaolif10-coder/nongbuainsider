@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T22:58:31.341769+00:00",
+ "updated": "2026-12-28T02:46:39.300821+00:00",
  "items": [
   {
    "feedId": "community-own",
@@ -443,21 +443,6 @@
    "feedId": "nb-sribunruang",
    "category": "ศรีบุญเรือง",
    "source": "Google News",
-   "publisher": "Moovit",
-   "title": "โรงเรียนบางกะปิ;Bang Kapi Schoolไปยังมหาวิทยาลัยรามคำแหง (หัวหมาก)ด้วยขนส่งสาธารณะ",
-   "link": "https://moovitapp.com/index/th/dir/%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%A7%E0%B8%B4%E0%B8%97%E0%B8%A2%E0%B8%B2%E0%B8%A5%E0%B8%B1%E0%B8%A2%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B8%84%E0%B8%B3%E0%B9%81%E0%B8%AB%E0%B8%87_%E0%B8%AB%E0%B8%B1%E0%B8%A7%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%81-stop_47035886-site_14504121-2401",
-   "summary": "ที่มา: Moovit",
-   "content": "",
-   "imageUrl": "",
-   "published": "2026-12-19T12:00:00+00:00",
-   "glink": "https://news.google.com/rss/articles/CBMisANBVV95cUxPbzd5LVVaVkFjQzgtbWVaZUxqN2NUUXp1OVAtNy1YRkl6bThZbEptWGpyRzBoaFgxMXI3bEEwWGFPbzNjc1l5Um5xZm9MY0dXN0xmbXNHMjNUZjJhVWtXVUVuRUpOQjZUQnZKcjFpNi1JbERzc0hUaS13dXl6QzJtbVN6UnBxa0JiaVFmMkhYMGgyU2hLbFhReW00SUVDRUhrbjMwUmRlX01SZ0ptTDN5M3diV0JMQ1V1VFFuY281ODh6azhVN09HRUoyVC1OMkhRczQ5ZVdFMHc2NGNJZnNmQ0pUb1p1cEpQQU4td01UV1FIdl9OWGRrTUVuZnFERGl2YWdWaUpHeTQ0d1Q1MDlfY210ZVNBdXJ2OU9tOS1WZFl5NDVGSG9qS2hacXFIMDd3QXpsdUstbFVBOTFLVW5YeFFuM3diWDFRNFVIRG9Jd3Q4SFlwR3VhN3dERDNDb0FzU0VUY19yY2J6NC1pekMzVTFES2RDb2RDMjBRdzlrQ1lxcHRORW56TE42Q1hIdWdORGpxWU9kQUdQYVBoQUctTFYwMWJiRGVkdXBWUFlTdy0?oc=5",
-   "hint": "Error code: 403 - Internal Server Error | Moovit",
-   "nb": false
-  },
-  {
-   "feedId": "nb-sribunruang",
-   "category": "ศรีบุญเรือง",
-   "source": "Google News",
    "publisher": "TrueID",
    "title": "\"เติ้ล–เฟิร์สวัน\" เสิร์ฟความหวานส่งท้ายปี ในงาน TrueMoney Fan Event TleFirstOne ทรูมันนี่จ่ายง่าย แถมใกล้เธอ",
    "link": "https://entertainment.trueid.net/detail/49dmjVxVJxKy",
@@ -482,6 +467,21 @@
    "published": "2026-12-22T09:45:00+00:00",
    "glink": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE44aURBT0xrd3VFZ3BRNEFWcUY2RkVHd19fVDViMmZmMWxGLWhvT0V0ckFEQXVTbGpfb1lhakhRanFOUDgwaU5qM1N4Z0x3M3FubEdzSmZoNXRDWDlYeTh1MXVRNA?oc=5",
    "hint": "เติ้ล มติมันท์ จัดเต็มโชว์เคสแรก ปลื้มซิงเกิลเดบิวต์ “แกล้งเข้าใจ” ทะลุล้านวิว! เติ้ล มติมันท์ จัดเต็มโชว์เคสแรก แฟนคลับแน่นฮอลล์กว่า 2,500 คน – ปลื้มซิงเกิลเดบิวต์ “แกล้งเข้าใจ” ทะลุล้านวิว ขอบคุณแฟนๆ ซัพพอร์ตล้นหลาม เติ้ล มติมันท์ จัดเต็มโชว์เคสแรก ปลื้มซิงเกิลเดบิวต์ “แกล้งเข้าใจ” ทะลุล้านวิว!",
+   "nb": false
+  },
+  {
+   "feedId": "nb-sribunruang",
+   "category": "ศรีบุญเรือง",
+   "source": "Google News",
+   "publisher": "banmuang.co.th",
+   "title": "ตามรวบ! มือปืนยิงเจาะอกพลทหารดับ อ้างโดนยิงก่อนจึงยิงสวนป้องกันตัว กลุ่มผู้ตายโต้ลั่นไม่มีอาวุธ",
+   "link": "https://www.banmuang.co.th/news/crime/501171",
+   "summary": "ที่มา: banmuang.co.th",
+   "content": "",
+   "imageUrl": "https://www.banmuang.co.th/uploads/news/img/l/501171_th.jpg",
+   "published": "2026-12-11T08:00:00+00:00",
+   "glink": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBkdnRGWTh5bHN4UzdTRmdnNkU2Z2FESkdRTFZlUWZWaDMyR3NFajRVQk5QM1Y4WEx5dnNRREdMLVJESHJEdVVxbWM1WjQ4aVM5WXA2VW1LOA?oc=5",
+   "hint": "ตามรวบ! มือปืนยิงเจาะอกพลทหารดับ อ้างโดนยิงก่อนจึงยิงสวนป้องกันตัว กลุ่มผู้ตายโต้ลั่นไม่มีอาวุธ เมื่อเวลา 08.00 น. วันที่ 11 ธันวาคม 2569 พ.ต.ท.ณรายุทธ ไตรยสุทธิ์ รอง ผกก.สืบสวน ภ.จว.นครพนม นำกำลังชุดสืบสวนเข้าควบคุมตัว นายบวรศักดิ์ คณานันท์ หรือ... บ้านเมือง - ตามรวบ! มือปืนยิงเจาะอกพลทหารดับ อ้างโดนยิงก่อนจึงยิงสวนป้องกันตัว กลุ่มผู้ตายโต้ลั่นไม่มีอาวุธ",
    "nb": false
   },
   {
@@ -737,21 +737,6 @@
    "published": "2026-12-20T11:07:10+00:00",
    "glink": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5SQ0NxMVNXeGxFZmxsM0ppS0dyTlNQamhiN1hwaTRlbFNLZU1wb1I5U3BMbVRXU0hBU256UjhRM3ozelEzczdDUDV1S09xVjBLNkZEVC1FaW9EUQ?oc=5",
    "hint": "อีกหนึ่งกำลังใจ.. อั้ม พัชราภา ทำบุญอุทิศให้ผู้เสียชีวิต เหตุกราดยิงหนองบัวลำภู รูปที่ 7 รูปที่ 7 จาก 9 · ภาพจาก Instagram aum_patchrapa อั้ม พัชราภา ถวายสังฆทาน ทำบุญอุทิศให้ผู้เสียชีวิต เหตุกราดยิงหนองบัวลำภู รูปที่ 7",
-   "nb": true
-  },
-  {
-   "feedId": "nb-travel",
-   "category": "ท่องเที่ยว",
-   "source": "Google News",
-   "publisher": "kapook.com",
-   "title": "มิลลิ ขอโทษ ปมดราม่าด่าแรง \"ไปก็ไปเป็นภาระ\" แจงสิ่งที่ต้องการสื่อจริง ๆ คือเรื่องนี้.. รูปที่ 7",
-   "link": "https://women.kapook.com/gallery/260937/696962",
-   "summary": "ที่มา: kapook.com",
-   "content": "",
-   "imageUrl": "https://s359.thaicdn.net/pagebuilder/6e6f7604-7f10-4dd5-b2b7-5ddff7db8bfe.jpg",
-   "published": "2026-12-20T15:25:55+00:00",
-   "glink": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XVDFXVFFvOGoyUk0wcDJ4cElnNXFfalp3elJKMGpZU2tsaDNSYTBoT0tQQllpYmtFT3lYM0R1NGhZUDc2bmdBWkpRYzBEakFEM2hoR29hTHJ6Zw?oc=5",
-   "hint": "มิลลิ ขอโทษ ปมดราม่าด่าแรง \"ไปก็ไปเป็นภาระ\" แจงสิ่งที่ต้องการสื่อจริง ๆ คือเรื่องนี้.. รูปที่ 7 รูปที่ 7 จาก 9 · ภาพจาก Instagram phuckitol มิลลิ ขอโทษแล้ว หลังดราม่าทวีตแรงปม กราดยิงหนองบัวลำภู แจงสิ่งที่ตั้งใจสื่อคือเรื่องนี้ รูปที่ 7",
    "nb": true
   },
   {
@@ -1307,21 +1292,6 @@
    "published": "2026-12-25T03:34:00+00:00",
    "glink": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA3VkJkS2FXQi1BdXFRMWpXWkRQd0hSUFpTMGtjaFozd0twVDJPWnFTOHdxWGJTYWZ3Nm9MRUNwZWIyNUgtSU9oMy04V05zVEoyS3VCSzlyVVJqdmRw?oc=5",
    "hint": "เปิดรายชื่อจว.อากาศหนาวเย็น 26-29 ธ.ค.69 อุณหภูมิต่ำสุด 8-15 องศา กรมอุตุนิยมวิทยา เปิดรายชื่อพื้นที่อากาศหนาวเย็น วันที่ 26-29 ธันวาคม 2569 อุณหภูมิต่ำสุด 8-15 องศาเซลเซียส เปิดรายชื่อจว.อากาศหนาวเย็น 26-29 ธ.ค.69 อุณหภูมิต่ำสุด 8-15 องศา",
-   "nb": false
-  },
-  {
-   "feedId": "nb-all",
-   "category": "ข่าวหนองบัว",
-   "source": "Google News",
-   "publisher": "thansettakij",
-   "title": "กรมอุตุฯเตือนฉบับ 2 มวลอากาศเย็นระลอกใหม่ 26-29 ธ.ค.ไทยหนาวส่งท้ายปี",
-   "link": "https://www.thansettakij.com/general-news/676544",
-   "summary": "ที่มา: thansettakij",
-   "content": "",
-   "imageUrl": "https://medias.thansettakij.com/uploads/images/md/2026/12/XL5fvzTqAt4gdAomNV1m.webp",
-   "published": "2026-12-24T09:42:00+00:00",
-   "glink": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE80RnJDdmNJRnJlN0ZPbmptVmhzRl9nLUQ0RFg3cy1fYUlaNkZmVC01R1BTazJHb3hJUHIwN1lSbjA3ZUxSVldleHJmV2dndTg4aW51WHJLbWFubVF6?oc=5",
-   "hint": "กรมอุตุฯเตือนฉบับ 2 มวลอากาศเย็นระลอกใหม่ 26-29 ธ.ค.ไทยหนาวส่งท้ายปี กรมอุตุนิยมวิทยา ออกประกาศฉบับ 2 มวลอากาศเย็นระลอกใหม่ปกคลุม ไทยเตรียมรับอากาศหนาวเย็น อุณหภูมิลดลง ลมแรง ในช่วงวันที่ 26-29 ธ.ค.69 กรมอุตุฯเตือนฉบับ 2 มวลอากาศเย็นระลอกใหม่ 26-29 ธ.ค.ไทยหนาวส่งท้ายปี",
    "nb": false
   },
   {
