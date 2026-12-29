@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T11:46:04.783698+00:00",
+ "updated": "2026-12-29T19:15:31.259205+00:00",
  "items": [
   {
    "feedId": "community-own",
@@ -272,6 +272,21 @@
    "published": "2026-12-09T08:00:00+00:00",
    "glink": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOblZncVZLaEljT1pnTFhJSnM2M21mQU9lY3Q5OGVGWjBfNjdxMUhXSUh1VmtFbUpGZXQ0Si1zeWM5SmJaUFFpQUM5LUVfcW96b1NlZURVVThtZllwMWd1RVBnWkM3TWItVWxSYzNkaGlaRnFfVkQ3cTdwTmZsWUNsWXZqY09FbjQwMExSTHB3RFEwZnF1ZmlDeXRZSDlfejFsdWpLUE15SjVmR2xHajRqaUFCXzdGZHV1SElEZ1RNSFY4d2FOSWJjNm1UdjlBU21oZXluQW1aQVlHTVk4WS1mSno4TDgzOHU2Zkdmc1loTHVUM0t4S3V3Mk5NZUctcmRaR1JMVjdHaGRIUnFUczMtNFYwQkpkVFZzbDd4ajZwck81NUZuSXdvYjhwX3NXdWdIX3ZHVEtIVllkX3RVUjdZeg?oc=5",
    "hint": "AppTech เทคโนโลยีอาหารสัตว์เคี้ยวเอื้อง ลดต้นทุน เพิ่มรายได้ จะทำอย่างไรเมื่อมีวัสดุทางการเกษตรเหลือทิ้งมากมายอยู่ใน - ปศุศาสตร์ นิวส์ AppTech เทคโนโลยีอาหารสัตว์เคี้ยวเอื้อง ลดต้นทุน เพิ่มรายได้",
+   "nb": false
+  },
+  {
+   "feedId": "nb-nonsang",
+   "category": "โนนสัง",
+   "source": "Google News",
+   "publisher": "ข่าวสด",
+   "title": "รอบด้านวงการพระ - เหรียญหลวงปู่สาย เขมธัมโม เจ้าอาวาสวัดป่าพรหมวิหาร",
+   "link": "https://www.khaosod.co.th/newspaper-column/amulets/news_10489199",
+   "summary": "ที่มา: ข่าวสด",
+   "content": "",
+   "imageUrl": "https://www.khaosod.co.th/wpapp/uploads/2026/11/pox-robdan1-scaled.jpg",
+   "published": "2026-12-01T08:00:00+00:00",
+   "glink": "https://news.google.com/rss/articles/CBMickFVX3lxTE1NeGtFQzltenFoSlU0VHJldkhIampHT2JUNDVNTkpKM0J3X2M4SEplelhrTmpuVjE0em9UZ29VNVlDU05UY0JidUtGTTNvWEVwcnVTa2J2LWQ2NXYybk1hT1J5YnBmM3BaTG5LS05OM2MxQQ?oc=5",
+   "hint": "รอบด้านวงการพระ - เหรียญหลวงปู่สาย เขมธัมโม เจ้าอาวาสวัดป่าพรหมวิหาร “การเดินทางเข้าถึงพุทธธรรมมิใช่เดินด้วยกาย แต่ต้องเดินด้วยใจจึงจะเข้าถึงได้” สารธรรมมงคล หลวงพ่อชา สุภัทโท วัดหนองป่าพง จ.อุบลราชธานี...♦ รอบด้านวงการพระ - เหรียญหลวงปู่สาย เขมธัมโม เจ้าอาวาสวัดป่าพรหมวิหาร",
    "nb": false
   },
   {
@@ -714,21 +729,6 @@
    "category": "ข่าวหนองบัว",
    "source": "Google News",
    "publisher": "LINE TODAY",
-   "title": "โพสต์ทั้งหมด | หนองบัวลำภูเอาจริง! ผนึก 26 เครือข่ายลุย 5 มาตรการเหล็ก สกัดเหล้า-บุหรี่ไฟฟ้า-อุบัติเหตุ หลังพบเยาวชน 15-19 ปี ดื่มพุ่ง 21.1%",
-   "link": "https://today.line.me/th/v3/posts/list/article/Vx6mv75",
-   "summary": "ที่มา: LINE TODAY",
-   "content": "",
-   "imageUrl": "https://today-obs.line-scdn.net/0hRfGbpXJODUl6GxAChqJyHkJNAThJfRdAWHRFLg0dBngANx5PFHleKggYVWUHKk9LWnwRew0eUXkFKU8dRA/w1200",
-   "published": "2026-12-24T11:08:49+00:00",
-   "glink": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Nb05nN2V3UFlxRWhmTFFtRUlrWW1oQWtVTENOeGVJTDEyNTJreld1Y0pPRGVTSXhIX0JnUUZTX0dCcW1nYTRGdkNnN2xZOWI3T3dVQnJIdGVwYzVWeEZlSUhDWjY?oc=5",
-   "hint": "โพสต์ทั้งหมด | หนองบัวลำภูเอาจริง! ผนึก 26 เครือข่ายลุย 5 มาตรการเหล็ก สกัดเหล้า-บุหรี่ไฟฟ้า-อุบัติเหตุ หลังพบเยาวชน 15-19 ปี ดื่มพุ่ง 21.1% | LINE TODAY 0โพสต์ | ไปคุยกันต่อ | หนองบัวลำภูเอาจริง! ผนึก 26 เครือข่ายลุย 5 มาตรการเหล็ก สกัดเหล้า-บุหรี่ไฟฟ้า-อุบัติเหตุ หลังพบเยาวชน 15-19 ปี ดื่มพุ่ง 21.1%... โพสต์ทั้งหมด | หนองบัวลำภูเอาจริง! ผนึก 26 เครือข่ายลุย 5 มาตรการเหล็ก สกัดเหล้า-บุหรี่ไฟฟ้า-อ",
-   "nb": true
-  },
-  {
-   "feedId": "nb-line",
-   "category": "ข่าวหนองบัว",
-   "source": "Google News",
-   "publisher": "LINE TODAY",
    "title": "เปิดรายชื่อ 8 จังหวัด กรมที่ดิน เดินสำรวจ ออกโฉนดที่ดิน ปี 2570 | สยามนิวส์",
    "link": "https://today.line.me/th/v3/article/MLGvp3z",
    "summary": "ที่มา: LINE TODAY",
@@ -809,7 +809,7 @@
    "summary": "ที่มา: LINE TODAY",
    "content": "",
    "imageUrl": "https://today-obs.line-scdn.net/0holmjgy74MENQEy0WeXRPFGhFPDJjdSpKcncrJHNEbnF-PycTOXxjICFDaW8tKn8WcCF2LCVBZ3F8IiQTaQ/w1200",
-   "published": "2026-12-28T09:26:45+00:00",
+   "published": "2026-12-29T13:10:31+00:00",
    "glink": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9CaGU5bVBJS0tKejN0WjlJbEJKV0w2bmctWEI0WjVRd04tdG81Zm9aWFRFNlRTV0lCSElFZ3VsNktubzcyb0FtQWgxdUZEMTFZak5iQTVB?oc=5",
    "hint": "เปิดรายชื่อ 25 สว. หยุดปฏิบัติหน้าที่ทันที! หลังศาลฎีการับคดีฮั้ว สว. ฟ้อง 77 ผู้ถูกกล่าวหา จับตารายชื่อ 26 ราย | THE ROOM 44 CHANNEL | LINE TODAY เปิดรายชื่อ 25 สว. หยุดปฏิบัติหน้าที่ทันที! หลังศาลฎีการับคดีฮั้ว สว. ฟ้อง 77 ผู้ถูกกล่าวหา จับตารายชื่อ 26 ราย จากกรณีศาลฎีกาแผนกคดีเลือกตั้งรับคำร้องคดีฮั้... เปิดรายชื่อ 25 สว. หยุดปฏิบัติหน้าที่ทันที! หลังศาลฎีการับคดีฮั้ว สว. ฟ้อง 77 ผู้ถูกกล่าวหา ",
    "nb": false
@@ -849,6 +849,21 @@
    "category": "ข่าวหนองบัว",
    "source": "Google News",
    "publisher": "LINE TODAY",
+   "title": "ประกาศแล้ว! อุตุฯ เตือนฉบับที่ 6 เปิดรายชื่อ 57 จังหวัดหนาวจัด อุณหภูมิลดฮวบฮาบ | สยามนิวส์",
+   "link": "https://today.line.me/th/v3/article/gzWXqeg",
+   "summary": "ที่มา: LINE TODAY",
+   "content": "",
+   "imageUrl": "https://today-obs.line-scdn.net/0hzB3M4swoJW0ONDglsnZaOjZiKRw9Uj9kLFBuDyoyc15zGGIzYgB2DiMwckFzBmRoLgFrXyIzL1V0DGtsMw/w1200",
+   "published": "2026-12-26T12:26:09+00:00",
+   "glink": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XQWRuaWp5d2hXMDAwZll3MEZDck1xSlY3VFYyU3gyc0lHZDNPQTY5VjFBNVNmOVVHS2JMZGNWZVY0NVBfNThhNEVHVHNaWFE1Qm0tUmNB?oc=5",
+   "hint": "ประกาศแล้ว! อุตุฯ เตือนฉบับที่ 6 เปิดรายชื่อ 57 จังหวัดหนาวจัด อุณหภูมิลดฮวบฮาบ | สยามนิวส์ | LINE TODAY วันที่ 26 ธันวาคม 2569 กรมอุตุนิยมวิทยาออกประกาศเตือนประชาชนทั่วประเทศไทย เฝ้าระวังสภาพอากาศหนาวเย็นลงอย่างรวดเร็วและคลื่นลมแรงบริเวณอ่าวไทย... ประกาศแล้ว! อุตุฯ เตือนฉบับที่ 6 เปิดรายชื่อ 57 จังหวัดหนาวจัด อุณหภูมิลดฮวบฮาบ | สยามนิวส์ | LINE TODAY",
+   "nb": false
+  },
+  {
+   "feedId": "nb-line",
+   "category": "ข่าวหนองบัว",
+   "source": "Google News",
+   "publisher": "LINE TODAY",
    "title": "ครบรอบ 10 ปี มสส. ชงกฎหมายใหม่ ให้อำนาจ จนท.สั่งห้ามเข้าใกล้เหยื่อความรุนแรง แม้ไม่ร้องทุกข์",
    "link": "https://today.line.me/th/v3/article/1DzO8oE",
    "summary": "ที่มา: LINE TODAY",
@@ -879,21 +894,6 @@
    "category": "ข่าวหนองบัว",
    "source": "Google News",
    "publisher": "LINE TODAY",
-   "title": "ประกาศแล้ว! อุตุฯ เตือนฉบับที่ 6 เปิดรายชื่อ 57 จังหวัดหนาวจัด อุณหภูมิลดฮวบฮาบ | สยามนิวส์",
-   "link": "https://today.line.me/th/v3/article/gzWXqeg",
-   "summary": "ที่มา: LINE TODAY",
-   "content": "",
-   "imageUrl": "https://today-obs.line-scdn.net/0hzB3M4swoJW0ONDglsnZaOjZiKRw9Uj9kLFBuDyoyc15zGGIzYgB2DiMwckFzBmRoLgFrXyIzL1V0DGtsMw/w1200",
-   "published": "2026-12-26T12:26:09+00:00",
-   "glink": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XQWRuaWp5d2hXMDAwZll3MEZDck1xSlY3VFYyU3gyc0lHZDNPQTY5VjFBNVNmOVVHS2JMZGNWZVY0NVBfNThhNEVHVHNaWFE1Qm0tUmNB?oc=5",
-   "hint": "ประกาศแล้ว! อุตุฯ เตือนฉบับที่ 6 เปิดรายชื่อ 57 จังหวัดหนาวจัด อุณหภูมิลดฮวบฮาบ | สยามนิวส์ | LINE TODAY วันที่ 26 ธันวาคม 2569 กรมอุตุนิยมวิทยาออกประกาศเตือนประชาชนทั่วประเทศไทย เฝ้าระวังสภาพอากาศหนาวเย็นลงอย่างรวดเร็วและคลื่นลมแรงบริเวณอ่าวไทย... ประกาศแล้ว! อุตุฯ เตือนฉบับที่ 6 เปิดรายชื่อ 57 จังหวัดหนาวจัด อุณหภูมิลดฮวบฮาบ | สยามนิวส์ | LINE TODAY",
-   "nb": false
-  },
-  {
-   "feedId": "nb-line",
-   "category": "ข่าวหนองบัว",
-   "source": "Google News",
-   "publisher": "LINE TODAY",
    "title": "ศาลฎีกาฯ รับคำร้อง คดีฮั้ว สว. 77 คน ส่งผลให้ 25 ส.ว. หยุดปฏิบัติหน้าที่ทันที | The Bangkok Insight",
    "link": "https://today.line.me/th/v3/article/kE1MZ6J",
    "summary": "ที่มา: LINE TODAY",
@@ -902,6 +902,21 @@
    "published": "2026-12-28T14:02:41+00:00",
    "glink": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE03LUlwVGREMnlXYUZXQWRFN3NLLTR6VEhtUDdSeVc0VHVIMmVTVGhubVlVRXNyb0g1N3dIMmItTkNoMnZQbThRU3FyWmxaQ3lOMHdDSkpn?oc=5",
    "hint": "ศาลฎีกาฯ รับคำร้อง คดีฮั้ว สว. 77 คน ส่งผลให้ 25 ส.ว. หยุดปฏิบัติหน้าที่ทันที | The Bangkok Insight | LINE TODAY ศาลฎีกาฯ มีมติรับคำร้อง กกต. สั่งให้ 25 สว.หยุดปฏิบัติหน้าที่ทันที จนกว่าศาลจะมีคำพิพากษ หลังจากคณะกรรมการการเลือกตั้ง (กกต.) มอบหมายเจ้าหน้าที่นำคำ... ศาลฎีกาฯ รับคำร้อง คดีฮั้ว สว. 77 คน ส่งผลให้ 25 ส.ว. หยุดปฏิบัติหน้าที่ทันที | The Bangkok Insight | LINE TODAY",
+   "nb": false
+  },
+  {
+   "feedId": "nb-line",
+   "category": "ข่าวหนองบัว",
+   "source": "Google News",
+   "publisher": "LINE TODAY",
+   "title": "ประกาศเเล้ว! เปิดรายชื่อ 15 จังหวัด กรมที่ดิน เดินสำรวจ ออกโฉนดที่ดิน ปี 2570 | สยามนิวส์",
+   "link": "https://today.line.me/th/v3/article/oqGWPz5",
+   "summary": "ที่มา: LINE TODAY",
+   "content": "",
+   "imageUrl": "https://today-obs.line-scdn.net/0hUZ0RbTHICnUNKxcimxx1IjV9BgQ-TRB8L0VNQC9_VBYnB0UiMhhZFiF8UllzSBgmLU5DR3p4U0ZwTEwmMg/w1200",
+   "published": "2026-12-27T05:01:12+00:00",
+   "glink": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByRmZVRmVvNjVxNkVDeVZ1M1NuVUlhOGdDUmd0d2RiNGFYTWJYNDJLX1J6bGRvbDd2d3BLR2Ywc3g1Vzl5VEhlY1NYT1lWQkhsRmxLejl3?oc=5",
+   "hint": "ประกาศเเล้ว! เปิดรายชื่อ 15 จังหวัด กรมที่ดิน เดินสำรวจ ออกโฉนดที่ดิน ปี 2570 | สยามนิวส์ | LINE TODAY เมื่อวันที่ 27 ธันวาคม 2569 มีรายงานว่าศูนย์อำนวยการเดินสำรวจออกโฉนดที่ดิน เดินหน้าลงพื้นที่ให้บริการประชาชนในพื้นที่ 7 จังหวัด ภาคเหนือ และในพื้นที่ 8 จั... ประกาศเเล้ว! เปิดรายชื่อ 15 จังหวัด กรมที่ดิน เดินสำรวจ ออกโฉนดที่ดิน ปี 2570 | สยามนิวส์ | LINE TODAY",
    "nb": false
   },
   {
@@ -968,21 +983,6 @@
    "feedId": "nb-all",
    "category": "ข่าวหนองบัว",
    "source": "Google News",
-   "publisher": "posttoday",
-   "title": "อบจ.หนองบัวลำภู ชวนส่งท้ายปี ชมคอนเสิร์ตฟรีบนภูพานน้อย",
-   "link": "https://www.posttoday.com/pr-news/pr-news/753879",
-   "summary": "ที่มา: posttoday",
-   "content": "",
-   "imageUrl": "https://image.posttoday.com/uploads/images/md/2026/12/sLEKmeaxanTyYhL5GhK5.webp",
-   "published": "2026-12-26T06:39:00+00:00",
-   "glink": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9vTlV6djI5LXl0RF9BTHAxWUtqRnBKU29ZM1k2RVdXRWtIZm1yYy10a1Zfc2Y1SVR3cWRlUVN0ZUpPT293N0puT1JzeU4zRFNWbkZqSU1pZmxrcEtw?oc=5",
-   "hint": "อบจ.หนองบัวลำภู ชวนส่งท้ายปี ชมคอนเสิร์ตฟรีบนภูพานน้อย นายก อบจ.หนองบัวลำภู \"ศรัณยา สุวรรณพรหม\" ชวนส่งท้ายปีบนภูพานน้อย สัปดาห์สุดท้าย \"ภูพานน้อย มิวสิค เฟสติวัล ครั้งที่ 2\" 25–27 ธันวาคม 2569 พบ มหาหิงค์ – ก้อง ห้วยไร่ – ไม้เมือง เข้าชมฟรี อบจ.หนองบัวลำภู ชวนส่งท้ายปี ชมคอนเสิร์ตฟรีบนภูพานน้อย",
-   "nb": true
-  },
-  {
-   "feedId": "nb-all",
-   "category": "ข่าวหนองบัว",
-   "source": "Google News",
    "publisher": "ไทยแทบลอยด์",
    "title": "ป.ป.ส. ตัดเนื้อร้าย ครั้งที่ 42 หนองบัวลำภู พบลูกจ้างผลบวก 8 ราย",
    "link": "https://thaitabloid.com/archives/339652",
@@ -993,21 +993,6 @@
    "glink": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8yUDFzZHlXQzRlSlZRQXE3SlBwbTJPU3QtNU1nTnBySnRCSEI3cmszX0lHQWcxSWtEWlpmYll5X1laSkhka1JXcm5aNzZsa21k?oc=5",
    "hint": "ป.ป.ส. ตัดเนื้อร้าย ครั้งที่ 42 หนองบัวลำภู พบลูกจ้างผลบวก 8 ราย ป.ป.ส. ตรวจหน่วยงานท้องถิ่น อ.ศรีบุญเรือง จ.หนองบัวลำภู ตามข้อร้องเรียนสายด่วน 1386 พบลูกจ้างผลบวก 8 ราย ส่งบำบัด ย้ำไม่ละเว้นเจ้าหน้าที่รัฐ ป.ป.ส. ตัดเนื้อร้าย ครั้งที่ 42 หนองบัวลำภู พบลูกจ้างผลบวก 8 ราย",
    "nb": true
-  },
-  {
-   "feedId": "nb-all",
-   "category": "ข่าวหนองบัว",
-   "source": "Google News",
-   "publisher": "สำนัก สารนิเทศ",
-   "title": "สสจ.สมุทรปราการ ประชุมคณะอนุกรรมการพิจารณาวินิจฉัยคำร้องขอรับเงินช่วยเหลือเบื้องต้น (ม.41) จังหวัดสมุทรปราการ ครั้งที่ 3/2570",
-   "link": "https://pr.moph.go.th/online/index/news/352828",
-   "summary": "ที่มา: สำนัก สารนิเทศ",
-   "content": "",
-   "imageUrl": "",
-   "published": "2026-12-28T07:12:58+00:00",
-   "glink": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5UYzhmcWVCb296S2NJVjZpcHFUTUl5QzhCQzBNQUJoNzRTNjFsUnNqZjdtdXhBVWREcTFBcTNFYkVNSkotTGh2eGxVNC1zNlNCLS1fQjNuZWNmQQ?oc=5",
-   "hint": "Attention Required! | Cloudflare",
-   "nb": false
   },
   {
    "feedId": "nb-all",
@@ -1074,6 +1059,21 @@
    "category": "ข่าวหนองบัว",
    "source": "Google News",
    "publisher": "สำนัก สารนิเทศ",
+   "title": "สสจ.สกลนคร “ประชุมศูนย์ ฌกส.อสม. ครั้งที่ 5/2569 ชี้แจงลงทะเบียน “หมอพร้อม” รับสิทธิตรวจสุขภาพของขวัญปีใหม่ สธ.”",
+   "link": "https://pr.moph.go.th/online/index/set/lang_thai/NzFvWU94VTB0eGtaU1cvOXNyNXNWZG5WdHczK1pJbjFPUGx5U3JUbDQ5VVVMTURxdm1vZE1WMW41T3dQcWNhdw==",
+   "summary": "ที่มา: สำนัก สารนิเทศ",
+   "content": "",
+   "imageUrl": "",
+   "published": "2026-12-28T19:00:49+00:00",
+   "glink": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPekhlY202ZlFXZjdqNXA1R1M3X3JVZmxKeEl1NmtycExjUkZNZkhhQmd2MWFCaEpjSTNmVzlOTEx6RklHN2tWQ2tFdlpPWHJXa1BuaUxtaDl2cDBmWlpHWnBlbFhEOEFhZlZhMWZLZ2VTeE5oS0V1U3ZLSWlvOU51LUwxWGlKYnAxZndESzE2cmM0S3AwLVBCX2x1ek41ODdJRXNTaVl2X3VVZ1J3bGtVdFFvNEIxWGVaOW1PNmZCY0hTZDBkdGRMSFF4ZmdzNmt6czRV?oc=5",
+   "hint": "Attention Required! | Cloudflare",
+   "nb": false
+  },
+  {
+   "feedId": "nb-all",
+   "category": "ข่าวหนองบัว",
+   "source": "Google News",
+   "publisher": "สำนัก สารนิเทศ",
    "title": "รพ.แม่สอด จัดประชุมวิชาการฟื้นฟูความรู้ด้านการป้องกัน และควบคุมการติดเชื้อในโรงพยาบาล ประจำปีงบประมาณ 2570",
    "link": "https://pr.moph.go.th/online/index/news/352702",
    "summary": "ที่มา: สำนัก สารนิเทศ",
@@ -1128,6 +1128,21 @@
    "glink": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JRzFCLUNiTGNvVlA1YjRHTE5iN0l5dGhjbkV1QWZJTUpQa0NtSVZMWXNQb0dKUWZMUUFDY3Q0NmVudkU5ODN4QnhSdkFQbm9MX1pZMnZLc1pSdw?oc=5",
    "hint": "Attention Required! | Cloudflare",
    "nb": false
+  },
+  {
+   "feedId": "nb-all",
+   "category": "ข่าวหนองบัว",
+   "source": "Google News",
+   "publisher": "thailandplus",
+   "title": "ผอ.สรพ. เข้าพบนายแพทย์ สสจ.หนองบัวลำภู หารือแนวทางขับเคลื่อนการพัฒนาคุณภาพสถานพยาบาลและเครือข่ายสุขภาพในพื้นที่",
+   "link": "https://www.thailandplus.tv/archives/1080349",
+   "summary": "ที่มา: thailandplus",
+   "content": "",
+   "imageUrl": "https://www.thailandplus.tv/wp-content/uploads/2026/12/628122_0.jpg",
+   "published": "2026-12-29T02:12:29+00:00",
+   "glink": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE44V21aRFR5eXBGZXRFLWZLc0Z4ZmtvM0JzQVp2NURVd2U5WGdRdjFKSHZtN1ZUcjBRel9yTE90c2tLMkd1Wi1IeVY4SzVhT3Zuai1VTTFITQ?oc=5",
+   "hint": "ผอ.สรพ. เข้าพบนายแพทย์ สสจ.หนองบัวลำภู หารือแนวทางขับเคลื่อนการพัฒนาคุณภาพสถานพยาบาลและเครือข่ายสุขภาพในพื้นที่ ผอ.สรพ. เข้าพบนายแพทย์ สสจ.หนองบัวลำภู หารือแนวทางขับเคลื่อนการพัฒนาคุณภาพสถานพยาบาลและเครือข่ายสุขภาพในพื้นที่ – THAILANDPLUS NEWS",
+   "nb": true
   },
   {
    "feedId": "nb-all",
@@ -1217,6 +1232,21 @@
    "published": "2026-12-25T02:11:52+00:00",
    "glink": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4xeWVKZkxMVi1rOEpMMXRQRnFUdHBPeXNTejM1enpTaktQakl4cTdaY3J5NkN4MFFZWEd2VlR6SDRaYW8xbnlfZFdfZjJ5c28?oc=5",
    "hint": "Just a moment...",
+   "nb": false
+  },
+  {
+   "feedId": "nb-all",
+   "category": "ข่าวหนองบัว",
+   "source": "Google News",
+   "publisher": "thansettakij",
+   "title": "กรมอุตุฯ เปิดชื่อ 5 จว.พรุ่งนี้ 24 ธ.ค.69 เข้าเกณฑ์อากาศหนาวเย็น",
+   "link": "https://www.thansettakij.com/general-news/676481",
+   "summary": "ที่มา: thansettakij",
+   "content": "",
+   "imageUrl": "https://medias.thansettakij.com/uploads/images/md/2026/12/AFUPMhNsHd1PuY99Ht3H.webp",
+   "published": "2026-12-23T10:20:00+00:00",
+   "glink": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1QckYwbUdtYk9wbElWcWJvZ2wwdFBfU2lvQXRFdm0zNGZyMTA5dkFLN2FvajRtdG5WWFZTZHhkTDFuSkNXWkJFVzRSazJrTUZfUVRpT1o3N05FNlQ1?oc=5",
+   "hint": "กรมอุตุฯ เปิดชื่อ 5 จว.พรุ่งนี้ 24 ธ.ค.69 เข้าเกณฑ์อากาศหนาวเย็น กรมอุตุนิยมวิทยา ประกาศฉบับ 15 เตือน 5 จังหวัดเหนือ อีสาน พรุ่งนี้ 24 ธ.ค.69 อากาศหนาวเย็น ส่วนภาคใต้ คลื่นลมแรง ปชช.ริมชายฝั่งระวังอันตรายจากคลื่นที่ซัดเข้าฝั่ง กรมอุตุฯ เปิดชื่อ 5 จว.พรุ่งนี้ 24 ธ.ค.69 เข้าเกณฑ์อากาศหนาวเย็น",
    "nb": false
   }
  ]
