@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T21:39:26.454988+00:00",
+ "updated": "2026-12-31T02:00:09.528700+00:00",
  "items": [
   {
    "feedId": "community-own",
@@ -182,6 +182,21 @@
    "published": "2026-12-28T04:57:00+00:00",
    "glink": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE81bEdHWmV4WVcxc2dEbTE4VEJvUGIwV2h6SXI0cUxONUFyemlFcjNYbXRMWmtQSGFJRnQxU2tZNkFlSWdEMG9nTTJNRDd5dnVJVlBIX2ZicFJqZDM5T0V2NElZQjhTQQ?oc=5",
    "hint": "Just a moment...",
+   "nb": false
+  },
+  {
+   "feedId": "nb-mueang",
+   "category": "อ.เมือง",
+   "source": "Google News",
+   "publisher": "สยามรัฐ",
+   "title": "กำนันบุกตรวจรถเสียหลัก ผงะพบครูวัย 33 พกไอซ์ รับเสพมาก่อนขับรถ",
+   "link": "https://siamrath.co.th/regional/338969",
+   "summary": "ที่มา: สยามรัฐ",
+   "content": "",
+   "imageUrl": "https://img.siamrath.co.th/assets/3bfa96b6-95d1-449d-8d17-2caabb542ce2?width=1200&quality=85&format=webp",
+   "published": "2026-12-01T08:00:00+00:00",
+   "glink": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBWSDAyRnl1aXFPcDZwM0VkcWhUUlJ0UkZ3a1lqeTVKTHQxUWFEeTJXSUZVQW9nVzBTOU1KUzRPVWNRdEhZVTBSRXRScUZmT0k?oc=5",
+   "hint": "à¸à¸³à¸à¸±à¸à¸à¸¸à¸à¸à¸£à¸§à¸à¸£à¸à¹à¸ªà¸µà¸¢à¸«à¸¥à¸±à¸ à¸à¸à¸°à¸à¸à¸à¸£à¸¹à¸§à¸±à¸¢ 33 à¸à¸à¹à¸­à¸à¹ à¸£à¸±à¸à¹à¸ªà¸à¸¡à¸²à¸à¹à¸­à¸à¸à¸±à¸à¸£à¸ - à¸ªà¸¢à¸²à¸¡à¸£à¸±à¸ à¸à¸à¸¢à¸²à¹à¸­à¸à¹à¸à¹à¸³à¸«à¸à¸±à¸ 0.70 à¸à¸£à¸±à¸¡ à¸à¸¸à¸à¸­à¸¢à¸¹à¹à¸à¸£à¸´à¹à¸§à¸à¸à¸­à¸à¹à¸à¸¥à¸«à¸à¹à¸²à¸£à¸ à¹à¸à¹à¸²à¸à¸±à¸§à¸¢à¸­à¸¡à¸£à¸±à¸à¹à¸ªà¸à¸¡à¸²à¸à¹à",
    "nb": false
   },
   {
@@ -804,6 +819,21 @@
    "category": "ข่าวหนองบัว",
    "source": "Google News",
    "publisher": "LINE TODAY",
+   "title": "24 ชั่วโมงข่าว 91 ประจำวันที่ 30 ธันวาคม 2569 | สวพ.FM91",
+   "link": "https://today.line.me/th/v3/article/eLz1nJx",
+   "summary": "ที่มา: LINE TODAY",
+   "content": "",
+   "imageUrl": "https://today-obs.line-scdn.net/0h5q8I85lSal4FMHcMjxIVCT1mZi82VnBXJ1UjMHdiMWggHHlcOVc5PSYwYHIhVS5aJVUjbSg1ZDp7UnkAMQ/w1200",
+   "published": "2026-12-30T22:43:27+00:00",
+   "glink": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90UTRCYVBRSExaWFhiN0NDZ1h0UldNM3ZDVjY1ZnpIZk9GQ3FOM0xlU2ZxUGdXbGZWc0xjN2d3OGkxRTdVWHVLdk1zQlEwNVFjdm5lWlRn?oc=5",
+   "hint": "24 ชั่วโมงข่าว 91 ประจำวันที่ 30 ธันวาคม 2569 | สวพ.FM91 | LINE TODAY 24 ชั่วโมงข่าว 91 ประจำวันที่ 30 ธันวาคม 2569 &amp;gt;&amp;gt; จ.สุราษฎร์ธานี อุบัติเหตุรถเก๋งเสียหลักฟาดต้นไม้ข้างทาง ริมถนนหมายเลข 41 อาสากู้... 24 ชั่วโมงข่าว 91 ประจำวันที่ 30 ธันวาคม 2569 | สวพ.FM91 | LINE TODAY",
+   "nb": false
+  },
+  {
+   "feedId": "nb-line",
+   "category": "ข่าวหนองบัว",
+   "source": "Google News",
+   "publisher": "LINE TODAY",
    "title": "ฝุ่น PM2.5 เกินค่ามาตรฐาน 43 จังหวัด กทม.หนัก กระทบสุขภาพ | Khaosod",
    "link": "https://today.line.me/th/v3/article/3NXm75Z",
    "summary": "ที่มา: LINE TODAY",
@@ -887,21 +917,6 @@
    "published": "2026-12-26T12:26:09+00:00",
    "glink": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XQWRuaWp5d2hXMDAwZll3MEZDck1xSlY3VFYyU3gyc0lHZDNPQTY5VjFBNVNmOVVHS2JMZGNWZVY0NVBfNThhNEVHVHNaWFE1Qm0tUmNB?oc=5",
    "hint": "ประกาศแล้ว! อุตุฯ เตือนฉบับที่ 6 เปิดรายชื่อ 57 จังหวัดหนาวจัด อุณหภูมิลดฮวบฮาบ | สยามนิวส์ | LINE TODAY วันที่ 26 ธันวาคม 2569 กรมอุตุนิยมวิทยาออกประกาศเตือนประชาชนทั่วประเทศไทย เฝ้าระวังสภาพอากาศหนาวเย็นลงอย่างรวดเร็วและคลื่นลมแรงบริเวณอ่าวไทย... ประกาศแล้ว! อุตุฯ เตือนฉบับที่ 6 เปิดรายชื่อ 57 จังหวัดหนาวจัด อุณหภูมิลดฮวบฮาบ | สยามนิวส์ | LINE TODAY",
-   "nb": false
-  },
-  {
-   "feedId": "nb-line",
-   "category": "ข่าวหนองบัว",
-   "source": "Google News",
-   "publisher": "LINE TODAY",
-   "title": "ประกาศเเล้ว! เปิดรายชื่อ 15 จังหวัด กรมที่ดิน เดินสำรวจ ออกโฉนดที่ดิน ปี 2570 | สยามนิวส์",
-   "link": "https://today.line.me/th/v3/article/oqGWPz5",
-   "summary": "ที่มา: LINE TODAY",
-   "content": "",
-   "imageUrl": "https://today-obs.line-scdn.net/0hUZ0RbTHICnUNKxcimxx1IjV9BgQ-TRB8L0VNQC9_VBYnB0UiMhhZFiF8UllzSBgmLU5DR3p4U0ZwTEwmMg/w1200",
-   "published": "2026-12-27T05:01:12+00:00",
-   "glink": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByRmZVRmVvNjVxNkVDeVZ1M1NuVUlhOGdDUmd0d2RiNGFYTWJYNDJLX1J6bGRvbDd2d3BLR2Ywc3g1Vzl5VEhlY1NYT1lWQkhsRmxLejl3?oc=5",
-   "hint": "ประกาศเเล้ว! เปิดรายชื่อ 15 จังหวัด กรมที่ดิน เดินสำรวจ ออกโฉนดที่ดิน ปี 2570 | สยามนิวส์ | LINE TODAY เมื่อวันที่ 27 ธันวาคม 2569 มีรายงานว่าศูนย์อำนวยการเดินสำรวจออกโฉนดที่ดิน เดินหน้าลงพื้นที่ให้บริการประชาชนในพื้นที่ 7 จังหวัด ภาคเหนือ และในพื้นที่ 8 จั... ประกาศเเล้ว! เปิดรายชื่อ 15 จังหวัด กรมที่ดิน เดินสำรวจ ออกโฉนดที่ดิน ปี 2570 | สยามนิวส์ | LINE TODAY",
    "nb": false
   },
   {
@@ -1088,6 +1103,21 @@
    "feedId": "nb-all",
    "category": "ข่าวหนองบัว",
    "source": "Google News",
+   "publisher": "Facebook",
+   "title": "POLITICS: เปิดคำสั่งศาลฎีกาฉบับเต็ม คดีฮั้ว สั่ง 25 สว. หยุดปฏิบัติหน้าที่ทันที ยกคำร้องผู้คัดค้านที่ 4 ขอแยกคดี-ไม่หยุดปฏิบัติหน้าที่ นัดตรวจพยานหลักฐานปลาย ม.ค. 70 วันนี้ (28 ธ.ค. 2569) เวลา 14.00 น. ศาลฎีกาแผนกคดีเลือกตั้ง นัดฟังคำสั่งคดีหมายเลขดำ ลต.สว.49/2569 ระหว่างคณะกรรมการการเลือกตั้ง (กกต.) ผู้ร้อง และพลเอก สวัสดิ์ ทัศนา กับพวกรวม 77 คน ผู้คัดค้านที่ 1-77 เรื่องขอให้วินิจฉัยการทุจริตการเลือก สว. โดยศาลฎีกาแผนกคดีเลือกตั้ง ได้ตรวจคำร้องแล้ว มีคำสั่งให้รับคำร้อง เอกสารประกอบคำร้องและบัญชีระบุพยานของผู้ร้องไว้พิจารณาวินิจฉัย โดยให้นัดตรวจพยานหลักฐาน วันที่ 21, 22, 25, 26 ม.ค. 70 เวลา 09.00-16.30 น. และให้คู่ความประชุมคดีร่วมกับเลขานุการองค์คณะเพื่อกำหนดกรอบประเด็นข้อพิพาท และจำนวนพยานที่ต้องนำมาไต่สวน โดยให้นัดประชุมคดีในวันที่ 18 ม.ค. 70 เวลา 09.00-16.30 น. ให้หมายแจ้งคำสั่งและสำเนาคำร้องให้ผู้คัดค้านที่ 1-77 ยื่นคำคัดค้าน เอกสารประกอบคำคัดค้าน และบัญชีระบุพยานภายใน 7 วันนับแต่วันที่ได้รับสำเนาคำร้อง การส่งถ้าไม่มีผู้รับ หรือไม่สามารถจะทำได้ ให้ปิดหมายไว้ ณ ภูมิลำเนาหรือที่อ",
+   "link": "https://www.facebook.com/TheReportersTH/posts/politics-%E0%B9%80%E0%B8%9B%E0%B8%B4%E0%B8%94%E0%B8%84%E0%B9%8D%E0%B8%B2%E0%B8%AA%E0%B8%B1%E0%B9%88%E0%B8%87%E0%B8%A8%E0%B8%B2%E0%B8%A5%E0%B8%8E%E0%B8%B5%E0%B8%81%E0%B8%B2%E0%B8%89%E0%B8%9A%E0%B8%B1%E0%B8%9A%E0%B9%80%E0%B8%95%E0%B9%87%E0%B8%A1-%E0%B8%84%E0%B8%94%E0%B8%B5%E0%B8%AE%E0%B8%B1%E0%B9%89%E0%B8%A7-%E0%B8%AA%E0%B8%B1%E0%B9%88%E0%B8%87-25-%E0%B8%AA%E0%B8%A7-%E0%B8%AB%E0%B8%A2%E0%B8%B8%E0%B8%94%E0%B8%9B%E0%B8%8F%E0%B8%B4%E0%B8%9A%E0%B8%B1%E0%B8%95%E0%B8%B4%E0%B8%AB%E0%B8%99%E0%B9%89%E0%B8%B2%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%97%E0%B8%B1%E0%B8%99%E0%B8%97%E0%B8%B5-%E0%B8%A2/1586427540345942/",
+   "summary": "ที่มา: Facebook",
+   "content": "",
+   "imageUrl": "",
+   "published": "2026-12-28T09:43:21+00:00",
+   "glink": "https://news.google.com/rss/articles/CBMi_AZBVV95cUxOZWVFOVlodjVveWpVdlhZWVpQT1RGOTZ2d2w0QUZNMk1IMWM1SDFIR0ZJR3BGUFl1ZWxFQk9lcHl6ZDROX3E3R1FtbmwxcjBDWW5YaWdQclVZMzM2MmxKd01zYkRPcFNyVmRSb3NBeE50ZFNKUEVQR3FBb3VncmNTblpnWUZFTWVuQVctZmx1QkZsVzJIU1o3MzlCYkVrMEdNZERlS3NUOTNBM1g0Wm9pNlcwaWN1ZmxHVUhLWWdVZlpWNTJQNm1BV0lBYWNPMHJTX0ZDVkRVXzZ4MXluczR2eTVFSGJsN250T09Ya3hiVVNITWVmcWFDNVA4bkpQODRmV25tYzFwS1FQc3k4ZWZkZm91U3p1Zm9RQ1hvakM2cm5nazg1M2ZGakdkWXEtUjJwUk1SclhlQlp1Zi1MRHl0cG9mX28wQUhaekNoWWEzdUxsZllHSm5uU1RQSDVsTlMxZ0tmR3Jua3BHaFNtN3Y5Y09JSkhLOEFJZzBibDRiU01jdlIwQzFVcTVoZHZVMjFQdkhILUlxbDhOVDdGTkZSbEI0NTl6cU53YUxabmw4UEZWVkkwc25JR053bVdUM2pBYjhockFScWV5b01obElRZ3M0T1k1TXVGQ3l6anFERFhJcW5jb3JxdDR2WGJINmdCNy1lbWtsUG5mOF90VUhrdXdGMXdJWE9menZIYUVyUDRLUGwyc011dGFvNThxRFNEdkJTdmZqU0s1U0RQTTM4Rjh0M3lVdzdud01zODBBTjk3Z0wyZHBhWEM4a3RvTFdvT1RSTjNOMVh2cWhUZUxiOElKdlMyWUFQRXNES3JPNGZoVHU3MHlvVHNOS3o1U2lQWEphMERHNWVDcmFNX2N2bG1UemdTcG10SGJzTDNTSFlNanhKRnhpZzluak80d1BaSmFRanFnaW5uWnpMdkMwSi1LNllIcF9ZVjZuTF9xQ1I5Yl8yUzA0dDJ1TmNjVFRGSU9pUUdFMnpGeHB1bjFZVHBmM2dSYjJvR3k4YjNFM1RidlhmWjZSbGhLLURNM1Y1ai1oR0F1TFNNOWFzN3pGQ0lkeTJ0NzVvbWxzMi16VlpVaUpPSVE2Z01PbDIwUzFMS2doUXhkRVFCa2tDdkpFcDB2Qm94STFXRzVQZmxWbk5vbXp5QTZwaXg3LS1PUW5TQ1h0SGtWZ0trWEJy?oc=5",
+   "hint": "Error Facebook",
+   "nb": false
+  },
+  {
+   "feedId": "nb-all",
+   "category": "ข่าวหนองบัว",
+   "source": "Google News",
    "publisher": "ช่อง 7",
    "title": "ใจฟู! หลังฉลอง “คริสต์มาส” เตรียมสัมผัสมวลอากาศเย็นกำลังแรงระลอกใหม่ 26 - 29 ธ.ค.นี้",
    "link": "https://www.ch7.com/en/news/212895/",
@@ -1172,21 +1202,6 @@
    "published": "2026-12-25T10:03:00+00:00",
    "glink": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAxWUUzNzZBSzlqZVBBbkVPZzVLX0lEM2MxWW9FOXo2dW9EOTRHNmtrak5QUnJZbVd0NjlDOER0djRxenR1aE4yaE9CV2RVeXhKZzlXTTQxWEhRc05u?oc=5",
    "hint": "22 จว.เหนือ อีสาน เสื้อกันหนาวพร้อม กรมอุตุฯเตือน 26 ธ.ค. อุณหภูมิลด ลมแรง เสื้อกันหนาวพร้อม! กรมอุตุนิยมวิทยา ออกประกาศฉบับ 4 เตือน 22 จังหวัดเหนือ อีสาน พรุ่งนี้ 25 ธ.ค.69 อากาศหนาวเย็น อุณหภูมิลดฮวบ ลมแรง 22 จว.เหนือ อีสาน เสื้อกันหนาวพร้อม กรมอุตุฯเตือน 26 ธ.ค. อุณหภูมิลด ลมแรง",
-   "nb": false
-  },
-  {
-   "feedId": "nb-all",
-   "category": "ข่าวหนองบัว",
-   "source": "Google News",
-   "publisher": "Sanook",
-   "title": "อากาศหนาวถึงวันไหน เช็กพยากรณ์ล่าสุด ยอดดอย 2 องศา",
-   "link": "https://www.sanook.com/health/39453/",
-   "summary": "ที่มา: Sanook",
-   "content": "",
-   "imageUrl": "https://s.isanook.com/he/0/ud/7/39453/cold.jpg?ip/crop/w1200h700/q80/jpg",
-   "published": "2026-12-28T11:18:00+00:00",
-   "glink": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5QaEIyWEZrWkRTZkNwNEctUmQyWmdPdVNxak9KUi1uUDZlUEpTam84S0ttbFREVXpaRlZ1WWVseWxoMFpqLU5BYXB1bTQ?oc=5",
-   "hint": "อากาศหนาวถึงวันไหน เช็กพยากรณ์ล่าสุด ยอดดอย 2 องศา อากาศหนาวถึงวันไหน เช็กเลย กรมอุตุฯ คาดไทยตอนบนยังหนาวต่อถึง 29 ธ.ค. 2569 ยอดดอยต่ำสุด 2 องศาฯ อีสาน 8 องศาฯ กรุงเทพฯ 18 องศาฯ อากาศหนาวถึงวันไหน เช็กพยากรณ์ล่าสุด ยอดดอย 2 องศา",
    "nb": false
   }
  ]
